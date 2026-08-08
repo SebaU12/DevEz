@@ -1,20 +1,15 @@
-node_modules
-.env
+node_modules/
+.next/
+.next-build/
+.env*
+!.env.example
+npm-debug.log*
 
-# Hardhat files
-/cache
-/artifacts
-
-# TypeChain files
-/typechain
-/typechain-types
-
-# solidity-coverage files
-/coverage
-/coverage.json
-
-# Hardhat Ignition default folder for deployments against a local node
-ignition/deployments/chain-31337
-
-.env.local
-.env.production
+# Hardhat
+cache/
+artifacts/
+typechain/
+typechain-types/
+coverage/
+coverage.json
+ignition/deployments/chain-31337/

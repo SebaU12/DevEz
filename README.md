@@ -1,294 +1,244 @@
-# DevEz Backend MVP
+# DevEz
 
-Backend MVP para hackathon que transforma acuerdos informales entre cliente y freelancer en acuerdos estructurados, genera contratos demo con IA y registra hitos verificables en `Arbitrum Sepolia`.
+### Del brief al contrato, sin vacíos
 
-## Stack
+DevEz es una experiencia web para desarrolladores freelance y empresas que transforma una conversación inicial en un alcance técnico estructurado, una estimación por hitos y un borrador de contrato editable.
 
-- `Node.js` + `Express`
-- `Solidity` + `Hardhat`
-- `Arbitrum Sepolia`
-- `OpenAI API` o fixtures mock
-- Persistencia local en JSON para velocidad de iteracion
+El producto reúne en un solo flujo la recopilación asistida de requisitos, generación contractual con IA, firma visual, revisión por ambas partes y seguimiento demostrativo de entregables.
 
-## Flujo principal
+> [!IMPORTANT]
+> Este repositorio implementa un prototipo demostrativo. La autenticación, la verificación de identidad y la custodia blockchain son simulaciones locales; no procesan identidad oficial, dinero ni transacciones reales. Los documentos generados no reemplazan la revisión de un profesional legal.
+
+## Experiencia del producto
+
+```mermaid
+flowchart LR
+    A[Brief del proyecto] --> B[Asistente contractual]
+    B --> C[Alcance y estimación]
+    C --> D[Borrador editable]
+    D --> E[Firma del freelancer]
+    E --> F[Revisión de la empresa]
+    F --> G[Contrato activo]
+    G --> H[Entrega por hitos]
+```
+
+### Asistente contractual
+
+El agente conversa en español y solicita una sola decisión relevante por turno. Distingue hechos confirmados, supuestos y recomendaciones, evita inventar datos y mantiene visibles los campos pendientes.
+
+Mientras avanza la conversación:
+
+- actualiza el expediente del proyecto;
+- calcula el porcentaje de información completada;
+- genera un contrato peruano con campos pendientes explícitos;
+- permite editar el texto manualmente;
+- prepara el documento para descarga en PDF.
+
+### Estudio de contrato
+
+La ruta `/crear` presenta un espacio de trabajo de tres paneles:
+
+1. Chatbot contractual redimensionable.
+2. Documento editable y descargable.
+3. Expediente con los datos estructurados del acuerdo.
+
+En escritorio, los paneles laterales inician con `490 px` para el chat y `360 px` para los datos. Los divisores aceptan arrastre, teclado y doble clic para restaurar sus medidas iniciales.
+
+### Firma y revisión
+
+La demostración incluye un flujo visual de tres pasos:
+
+- firma manuscrita mediante `canvas`;
+- captura o carga de imagen del rostro;
+- captura o carga de imagen del DNI.
+
+Las imágenes se mantienen en la sesión del navegador y no se incorporan al PDF, salvo la firma manuscrita aplicada por el usuario.
+
+### Portales por rol
+
+El portal de **Freelancer** permite crear contratos y consultar su estado. El portal de **Empresa** permite revisar el acuerdo, completar la firma demostrativa y acceder al seguimiento por hitos.
+
+El tablero del proyecto simula:
+
+- cuatro entregables consecutivos;
+- aprobación y liberación por hito;
+- montos expresados en ETH;
+- trazabilidad y custodia blockchain visuales.
+
+## Stack tecnológico
+
+| Área | Tecnología |
+|---|---|
+| Framework | Next.js 15, App Router |
+| Interfaz | React 19, TypeScript y CSS |
+| IA | AI SDK, `@ai-sdk/openai` y OpenAI |
+| Validación | Zod |
+| PDF | jsPDF |
+| Iconografía | Lucide React |
+| Estado demo | `localStorage` |
+
+## Arquitectura
 
 ```text
-Create users
-  -> Create project
-  -> Structure agreement with AI
-  -> Generate markdown contract
-  -> Client accepts
-  -> Freelancer accepts
-  -> Register contract hash on Arbitrum Sepolia
-  -> Submit deliverable
-  -> AI review
-  -> Client approves milestone
+app/
+├── api/
+│   ├── chat/route.ts              # Streaming de la conversación con el agente
+│   └── contract/route.ts          # Extracción estructurada y contrato actualizado
+├── crear/page.tsx                 # Estudio contractual
+├── empresa/
+│   ├── page.tsx                   # Portal de empresa
+│   └── proyectos/plataforma-web/  # Seguimiento de hitos
+├── freelancer/page.tsx            # Portal del freelancer
+├── login/page.tsx                 # Acceso demostrativo por rol
+├── globals.css                    # Sistema visual y diseño responsive
+├── layout.tsx                     # Metadatos y layout raíz
+└── page.tsx                       # Página pública
+
+components/
+├── contract-chat.tsx              # Chat, expediente, editor y descarga
+├── signature-flow.tsx             # Firma y verificación visual
+├── company-dashboard.tsx          # Experiencia de empresa
+├── freelancer-dashboard.tsx       # Experiencia del freelancer
+├── milestone-dashboard.tsx        # Gestión demostrativa de entregables
+└── ...                            # Cabecera, marca, navegación y tarjetas
+
+lib/
+├── contract-agent.ts              # Instrucciones del agente contractual
+└── demo-state.ts                  # Estado persistente de la demostración
 ```
 
-## Endpoints principales
+### Flujo de IA
 
-- `GET /api/health`
-- `POST /api/users`
-- `GET /api/users/:id`
-- `POST /api/projects`
-- `GET /api/projects/:id`
-- `POST /api/projects/:id/structure`
-- `GET /api/agreements/:id`
-- `GET /api/agreements/:id/blockchain`
-- `GET /api/agreements/:id/contracts`
-- `GET /api/agreements/:id/milestones`
-- `POST /api/agreements/:id/generate-contract`
-- `POST /api/agreements/:id/accept`
-- `POST /api/milestones/:id/submit`
-- `POST /api/milestones/:id/review`
-- `POST /api/milestones/:id/approve`
+La aplicación separa la conversación de la generación estructurada:
 
-## Integracion con frontend
+| Endpoint | Responsabilidad |
+|---|---|
+| `POST /api/chat` | Ejecuta el agente y transmite su respuesta al chat. |
+| `POST /api/contract` | Convierte la conversación en datos validados y actualiza el contrato. |
 
-El backend esta pensado para que el frontend trate a `GET /api/agreements/:id` como la vista principal del producto.
+Ambos endpoints requieren `OPENAI_API_KEY`. El modelo configurado actualmente es `gpt-5.6-sol` y el tiempo máximo por solicitud es de 30 segundos.
 
-### Base URL
+El esquema contractual exige campos para partes, servicio, tecnología, alcance, entregables, plazo, hitos, revisiones, mantenimiento, precio y progreso. Los datos faltantes se conservan como `Por definir` en lugar de ser inferidos.
 
-En local:
+## Instalación local
 
-```text
-http://localhost:3000/api
-```
+### Requisitos
 
-### Flujo recomendado desde frontend
+- Node.js 20 o superior recomendado.
+- npm.
+- Una clave de OpenAI con acceso al modelo configurado.
 
-```text
-1. Crear client user
-2. Crear freelancer user
-3. Crear project
-4. Estructurar project con IA
-5. Generar contrato
-6. Aceptar contrato por ambas partes
-7. Leer agreement agregado
-8. Subir deliverable
-9. Ejecutar review
-10. Aprobar milestone
-11. Refrescar agreement agregado
-```
-
-### Mapa de pantallas -> endpoints
-
-- Pantalla de alta de usuarios
-  - `POST /api/users`
-  - `GET /api/users/:id`
-- Pantalla de creacion de proyecto
-  - `POST /api/projects`
-  - `GET /api/projects/:id`
-- Pantalla de estructuracion del acuerdo
-  - `POST /api/projects/:id/structure`
-- Pantalla de contrato
-  - `POST /api/agreements/:id/generate-contract`
-  - `POST /api/agreements/:id/accept`
-  - `GET /api/agreements/:id/contracts`
-- Pantalla principal del proyecto/acuerdo
-  - `GET /api/agreements/:id`
-  - `GET /api/agreements/:id/blockchain`
-  - `GET /api/agreements/:id/milestones`
-- Pantalla de entregables
-  - `POST /api/milestones/:id/submit`
-  - `POST /api/milestones/:id/review`
-  - `POST /api/milestones/:id/approve`
-
-### Endpoints clave con payloads
-
-Crear usuario:
-
-```http
-POST /api/users
-Content-Type: application/json
-```
-
-```json
-{
-  "name": "Demo Client",
-  "email": "client@example.com",
-  "role": "CLIENT",
-  "walletAddress": "0x1111111111111111111111111111111111111111"
-}
-```
-
-Crear proyecto:
-
-```http
-POST /api/projects
-Content-Type: application/json
-```
-
-```json
-{
-  "title": "Ecommerce MVP",
-  "description": "Need an ecommerce app with login, catalog, cart, and checkout.",
-  "clientId": "client-uuid",
-  "freelancerId": "freelancer-uuid"
-}
-```
-
-Estructurar proyecto con IA:
-
-```http
-POST /api/projects/:id/structure
-```
-
-Generar contrato:
-
-```http
-POST /api/agreements/:id/generate-contract
-```
-
-Aceptar contrato:
-
-```http
-POST /api/agreements/:id/accept
-Content-Type: application/json
-```
-
-```json
-{
-  "userId": "client-or-freelancer-uuid"
-}
-```
-
-Subir deliverable:
-
-```http
-POST /api/milestones/:id/submit
-Content-Type: application/json
-```
-
-```json
-{
-  "description": "Frontend completed and deployed.",
-  "repositoryUrl": "https://github.com/example/project",
-  "deploymentUrl": "https://demo.example.com"
-}
-```
-
-Ejecutar review:
-
-```http
-POST /api/milestones/:id/review
-```
-
-Aprobar milestone:
-
-```http
-POST /api/milestones/:id/approve
-Content-Type: application/json
-```
-
-```json
-{
-  "userId": "client-uuid"
-}
-```
-
-### Respuesta mas importante para UI
-
-Usa `GET /api/agreements/:id` para poblar la mayor parte del frontend.
-
-Ese endpoint devuelve:
-
-- `project`
-- `client`
-- `freelancer`
-- `specification`
-- `contract`
-- `contracts`
-- `acceptances`
-- `blockchain`
-- `milestones`
-
-Con eso puedes construir una vista tipo timeline o dashboard sin hacer demasiadas llamadas separadas.
-
-### Ejemplo simple con fetch
-
-```js
-const API_BASE_URL = 'http://localhost:3000/api';
-
-async function createUser(payload) {
-  const response = await fetch(`${API_BASE_URL}/users`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload)
-  });
-
-  if (!response.ok) {
-    throw await response.json();
-  }
-
-  return response.json();
-}
-
-async function getAgreement(agreementId) {
-  const response = await fetch(`${API_BASE_URL}/agreements/${agreementId}`);
-
-  if (!response.ok) {
-    throw await response.json();
-  }
-
-  return response.json();
-}
-```
-
-### Recomendaciones de frontend
-
-- Refresca `GET /api/agreements/:id` despues de cada accion importante.
-- Trata `AI review` como recomendacion, no como aprobacion automatica.
-- Muestra `blockchainStatus` y `transactionHash` para dar trazabilidad.
-- Si usas React o Next.js, guarda `agreementId` como la llave principal de navegacion.
-- Para demo, es suficiente un polling simple despues de `accept` y `approve`.
-
-### Errores comunes esperables
-
-- `400`: faltan campos requeridos o el estado del acuerdo no permite la accion
-- `403`: el usuario no puede aprobar o aceptar ese recurso
-- `404`: no existe el recurso
-- `503`: fallo temporal de OpenAI o blockchain
-
-## Setup
-
-1. Instala dependencias:
+### Configuración
 
 ```bash
 npm install
+cp .env.example .env.local
 ```
 
-2. Crea `.env` desde `.env.example`
+Edita `.env.local`:
 
-3. Compila el contrato:
+```dotenv
+OPENAI_API_KEY=tu_clave_de_openai
+```
+
+Inicia el entorno de desarrollo:
 
 ```bash
-npx hardhat compile
+npm run dev
 ```
 
-4. Inicia el backend:
+Abre [http://localhost:3000](http://localhost:3000).
 
-```bash
-npm start
+## Comandos disponibles
+
+| Comando | Descripción |
+|---|---|
+| `npm run dev` | Inicia Next.js en modo desarrollo. |
+| `npm run lint` | Ejecuta las reglas de ESLint. |
+| `npm run build` | Valida tipos y genera una compilación optimizada. |
+| `npm run start` | Sirve la compilación de producción. |
+
+Las compilaciones utilizan `.next-build` para no invalidar los manifiestos de un servidor de desarrollo activo.
+
+## Rutas
+
+| Ruta | Acceso | Descripción |
+|---|---|---|
+| `/` | Público | Presentación del producto. |
+| `/crear` | Público en la demo | Asistente y estudio contractual. |
+| `/login` | Público | Selección de perfil y acceso demostrativo. |
+| `/freelancer` | Demo | Panel de contratos del freelancer. |
+| `/empresa` | Demo | Revisión y firma por parte de la empresa. |
+| `/empresa/proyectos/plataforma-web` | Demo | Aprobación secuencial de hitos. |
+
+## Credenciales de demostración
+
+Las credenciales aparecen precargadas en `/login`:
+
+| Perfil | Correo | Contraseña |
+|---|---|---|
+| Freelancer | `freelancer@izicontract.pe` | `IziFreelancer2026!` |
+| Empresa | `empresa@izicontract.pe` | `IziEmpresa2026!` |
+
+> [!CAUTION]
+> Estas credenciales están escritas en el cliente y solo sirven para la demostración. No deben reutilizarse como mecanismo de autenticación real.
+
+## Estado y persistencia
+
+El avance del flujo se guarda en `localStorage` bajo la clave `izicontract-demo-state`. El estado contempla:
+
+- borrador, pendiente de empresa o contrato activo;
+- firma del freelancer y de la empresa;
+- hito actual del proyecto.
+
+Para reiniciar manualmente la demostración desde la consola del navegador:
+
+```js
+localStorage.removeItem("izicontract-demo-state");
+localStorage.removeItem("izicontract-role");
+localStorage.removeItem("izicontract-session");
+location.reload();
 ```
 
-## Demo local rapida
+## Diseño y accesibilidad
 
-Con `USE_AI_MOCK=true` puedes correr:
+La interfaz es mobile-first y se adapta progresivamente a tablet y escritorio. Incluye:
 
-```bash
-npm run demo:flow
-```
+- navegación semántica y enlace para saltar al contenido;
+- etiquetas accesibles en formularios y botones con iconos;
+- estados de foco visibles;
+- objetivos táctiles amplios;
+- soporte para `prefers-reduced-motion`;
+- contenido largo con ajuste y scroll controlado;
+- divisores operables mediante puntero y teclado;
+- regiones `aria-live` para respuestas y estados asíncronos.
 
-## Deploy a Arbitrum Sepolia
+## Consideraciones para producción
 
-```bash
-npx hardhat run scripts/deploy-dev-ez.js --network arbitrumSepolia
-```
+Antes de publicar una versión real se debe implementar:
 
-Guarda luego `DEV_EZ_CONTRACT_ADDRESS` en `.env`.
+1. Autenticación y autorización en servidor.
+2. Base de datos y aislamiento de información por organización.
+3. Cifrado, políticas de retención y consentimiento para datos personales.
+4. Verificación de identidad con un proveedor autorizado.
+5. Firma electrónica conforme al marco legal aplicable.
+6. Almacenamiento seguro y versionado de contratos.
+7. Integración blockchain o de pagos real, con auditoría independiente.
+8. Protección de APIs mediante validación, límites de uso y observabilidad.
+9. Revisión legal de las plantillas contractuales.
+10. Pruebas automatizadas de los flujos críticos.
 
-## Documentacion relacionada
+## Principios del agente
 
-- `docs/demo-commands.md`
-- `openspec/specs/`
+El asistente está diseñado para:
+
+- preguntar primero por aquello que más afecta alcance, tiempo, precio o riesgo;
+- no volver a solicitar información ya confirmada;
+- expresar estimaciones como rangos sujetos a dependencias;
+- solicitar confirmación antes de convertir supuestos en obligaciones;
+- mantener pendientes visibles mientras falten datos críticos;
+- proteger de manera equilibrada al freelancer y al cliente.
+
+---
+
+**DevEz** · Contratos claros para proyectos de software mejor definidos.

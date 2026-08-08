@@ -7,7 +7,7 @@ DevEz es una experiencia web para desarrolladores freelance y empresas que trans
 El producto reúne en un solo flujo la recopilación asistida de requisitos, generación contractual con IA, firma visual, revisión por ambas partes y seguimiento demostrativo de entregables.
 
 > [!IMPORTANT]
-> Este repositorio implementa un prototipo demostrativo. La autenticación, la verificación de identidad y la custodia blockchain son simulaciones locales; no procesan identidad oficial, dinero ni transacciones reales. Los documentos generados no reemplazan la revisión de un profesional legal.
+> La interfaz implementa una experiencia demostrativa de autenticación y verificación de identidad. El repositorio también conserva el backend original con integración opcional a Arbitrum Sepolia. Usa los modos mock durante la demo y no emplees claves con fondos reales. Los documentos generados no reemplazan la revisión de un profesional legal.
 
 ## Experiencia del producto
 
@@ -76,6 +76,9 @@ El tablero del proyecto simula:
 | PDF | jsPDF |
 | Iconografía | Lucide React |
 | Estado demo | `localStorage` |
+| Backend | Node.js y Express |
+| Blockchain | Solidity, Hardhat y Arbitrum Sepolia |
+| Persistencia backend | JSON local |
 
 ## Arquitectura
 
@@ -105,6 +108,11 @@ components/
 lib/
 ├── contract-agent.ts              # Instrucciones del agente contractual
 └── demo-state.ts                  # Estado persistente de la demostración
+
+src/                               # Servicios del backend original
+contracts/                         # Contrato Solidity
+scripts/                           # Despliegue, seed y flujo demostrativo
+server.js                          # API REST Express
 ```
 
 ### Flujo de IA
@@ -147,6 +155,12 @@ Inicia el entorno de desarrollo:
 npm run dev
 ```
 
+En otra terminal, inicia el backend en el puerto `3001`:
+
+```bash
+npm run backend:dev
+```
+
 Abre [http://localhost:3000](http://localhost:3000).
 
 ## Comandos disponibles
@@ -157,8 +171,39 @@ Abre [http://localhost:3000](http://localhost:3000).
 | `npm run lint` | Ejecuta las reglas de ESLint. |
 | `npm run build` | Valida tipos y genera una compilación optimizada. |
 | `npm run start` | Sirve la compilación de producción. |
+| `npm run backend:dev` | Inicia la API Express local en el puerto 3001. |
+| `npm run backend:start` | Inicia la API Express usando `PORT`. |
+| `npm run seed:demo` | Restablece los datos demostrativos del backend. |
+| `npm run demo:flow` | Ejecuta el flujo integral del backend. |
+| `npm run contract:compile` | Compila el contrato Solidity con Hardhat. |
 
 Las compilaciones utilizan `.next-build` para no invalidar los manifiestos de un servidor de desarrollo activo.
+
+## Backend y blockchain
+
+El backend original permanece integrado en el mismo repositorio. Expone una API REST para usuarios, proyectos, acuerdos, contratos y entregables:
+
+| Método y ruta | Función |
+|---|---|
+| `GET /api/health` | Estado de la API y sus integraciones. |
+| `POST /api/users` | Registra un cliente o freelancer. |
+| `POST /api/projects` | Crea un proyecto. |
+| `POST /api/projects/:id/structure` | Estructura el acuerdo mediante IA. |
+| `GET /api/agreements/:id` | Devuelve la vista agregada del acuerdo. |
+| `POST /api/agreements/:id/generate-contract` | Genera el contrato. |
+| `POST /api/agreements/:id/accept` | Registra la aceptación de una parte. |
+| `POST /api/milestones/:id/submit` | Registra un entregable. |
+| `POST /api/milestones/:id/review` | Ejecuta la revisión asistida. |
+| `POST /api/milestones/:id/approve` | Aprueba un hito. |
+
+Para una demo completamente local configura:
+
+```dotenv
+USE_AI_MOCK=true
+USE_BLOCKCHAIN_MOCK=true
+```
+
+Next.js utiliza el puerto `3000` y Express el `3001`, evitando conflictos entre ambos procesos.
 
 ## Rutas
 

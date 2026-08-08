@@ -1,0 +1,49 @@
+{
+  "title": "Ecommerce Development",
+  "description": "Build an ecommerce application for a startup client.",
+  "scope": [
+    "Authentication",
+    "Product catalog",
+    "Shopping cart",
+    "Checkout flow"
+  ],
+  "exclusions": [
+    "Mobile application"
+  ],
+  "technologies": [
+    "React",
+    "Node.js"
+  ],
+  "startDate": null,
+  "deadline": null,
+  "totalPrice": 1000,
+  "currency": "USD",
+  "revisions": 2,
+  "milestones": [
+    {
+      "title": "Frontend",
+      "description": "Implement the ecommerce user interface.",
+      "amount": 400,
+      "acceptanceCriteria": [
+        "Functional login",
+        "Product catalog",
+        "Working cart",
+        "Responsive layout"
+      ]
+    },
+    {
+      "title": "Backend",
+      "description": "Implement the ecommerce API and data flows.",
+      "amount": 600,
+      "acceptanceCriteria": [
+        "REST API",
+        "Authentication",
+        "Product CRUD",
+        "Documented endpoints"
+      ]
+    }
+  ],
+  "assumptions": [
+    "The client provides branding and product copy."
+  ]
+}

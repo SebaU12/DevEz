@@ -1,0 +1,27 @@
+{
+  "result": "PARTIAL",
+  "score": 86,
+  "summary": "Three of four acceptance criteria have clear evidence.",
+  "criteria": [
+    {
+      "criterion": "Functional login",
+      "status": "PASS",
+      "reason": "The deliverable claims login is complete."
+    },
+    {
+      "criterion": "Product catalog",
+      "status": "PASS",
+      "reason": "The deliverable includes product browsing."
+    },
+    {
+      "criterion": "Working cart",
+      "status": "PASS",
+      "reason": "The deliverable includes cart interactions."
+    },
+    {
+      "criterion": "Responsive layout",
+      "status": "UNKNOWN",
+      "reason": "There is not enough evidence to confirm responsiveness."
+    }
+  ]
+}

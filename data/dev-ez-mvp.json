@@ -1,0 +1,2252 @@
+{
+  "users": [
+    {
+      "id": "8ae99573-b50c-42b1-a4f1-733c19e845b7",
+      "name": "Startup XYZ",
+      "email": "client@example.com",
+      "role": "CLIENT",
+      "walletAddress": null,
+      "createdAt": "2026-08-08T02:16:33.394Z"
+    },
+    {
+      "id": "029bea15-3e95-46f4-8513-cc156e85171c",
+      "name": "Freelancer Dev",
+      "email": "freelancer@example.com",
+      "role": "FREELANCER",
+      "walletAddress": null,
+      "createdAt": "2026-08-08T02:16:33.395Z"
+    },
+    {
+      "id": "1da22e18-b4f7-4819-a5a9-431f8908bc2e",
+      "name": "Demo Client",
+      "email": "client-1786156160295@example.com",
+      "role": "CLIENT",
+      "walletAddress": "0x1111111111111111111111111111111111111111",
+      "createdAt": "2026-08-08T02:29:20.349Z"
+    },
+    {
+      "id": "60727896-48a4-455f-a089-9f6f97ee61df",
+      "name": "Demo Freelancer",
+      "email": "freelancer-1786156160367@example.com",
+      "role": "FREELANCER",
+      "walletAddress": "0x2222222222222222222222222222222222222222",
+      "createdAt": "2026-08-08T02:29:20.373Z"
+    },
+    {
+      "id": "f7d10e92-e4b2-489d-818b-929992532173",
+      "name": "Demo Client",
+      "email": "client-1786159346098@example.com",
+      "role": "CLIENT",
+      "walletAddress": "0x1111111111111111111111111111111111111111",
+      "createdAt": "2026-08-08T03:22:26.146Z"
+    },
+    {
+      "id": "282e3a55-a05c-4833-b961-e00106596860",
+      "name": "Demo Freelancer",
+      "email": "freelancer-1786159346155@example.com",
+      "role": "FREELANCER",
+      "walletAddress": "0x2222222222222222222222222222222222222222",
+      "createdAt": "2026-08-08T03:22:26.158Z"
+    },
+    {
+      "id": "039dfafe-2e3c-4fd3-8bd4-af5f0eede3cc",
+      "name": "Demo Client",
+      "email": "client-1786160105994@example.com",
+      "role": "CLIENT",
+      "walletAddress": "0x1111111111111111111111111111111111111111",
+      "createdAt": "2026-08-08T03:35:06.042Z"
+    },
+    {
+      "id": "57b1123c-c751-4e8f-b8dd-378dac54e067",
+      "name": "Demo Freelancer",
+      "email": "freelancer-1786160106054@example.com",
+      "role": "FREELANCER",
+      "walletAddress": "0x2222222222222222222222222222222222222222",
+      "createdAt": "2026-08-08T03:35:06.060Z"
+    },
+    {
+      "id": "72267c44-02e2-491f-a2b1-3257d8671953",
+      "name": "Demo Client",
+      "email": "client-1786160352704@example.com",
+      "role": "CLIENT",
+      "walletAddress": "0x1111111111111111111111111111111111111111",
+      "createdAt": "2026-08-08T03:39:12.752Z"
+    },
+    {
+      "id": "f7fe9f81-e0f5-438a-a614-43cc7a72d27b",
+      "name": "Demo Freelancer",
+      "email": "freelancer-1786160352760@example.com",
+      "role": "FREELANCER",
+      "walletAddress": "0x2222222222222222222222222222222222222222",
+      "createdAt": "2026-08-08T03:39:12.763Z"
+    },
+    {
+      "id": "9c0969b5-fb13-4c3a-be49-959323075d2c",
+      "name": "Demo Client",
+      "email": "client-1786160431312@example.com",
+      "role": "CLIENT",
+      "walletAddress": "0x1111111111111111111111111111111111111111",
+      "createdAt": "2026-08-08T03:40:31.385Z"
+    },
+    {
+      "id": "37b73a68-578d-4640-bfe9-c1a57021e967",
+      "name": "Demo Freelancer",
+      "email": "freelancer-1786160431398@example.com",
+      "role": "FREELANCER",
+      "walletAddress": "0x2222222222222222222222222222222222222222",
+      "createdAt": "2026-08-08T03:40:31.405Z"
+    },
+    {
+      "id": "9a4e35e5-e6ef-4ac0-b65e-b1cae0f3f549",
+      "name": "Demo Client",
+      "email": "client-1786160589877@example.com",
+      "role": "CLIENT",
+      "walletAddress": "0x1111111111111111111111111111111111111111",
+      "createdAt": "2026-08-08T03:43:09.956Z"
+    },
+    {
+      "id": "ca488484-fd6a-4c61-998d-3fa0fe49c74d",
+      "name": "Demo Freelancer",
+      "email": "freelancer-1786160589970@example.com",
+      "role": "FREELANCER",
+      "walletAddress": "0x2222222222222222222222222222222222222222",
+      "createdAt": "2026-08-08T03:43:09.977Z"
+    },
+    {
+      "id": "150dd12a-1b16-4793-a53c-11be017961b7",
+      "name": "Demo Client",
+      "email": "client-1786160663047@example.com",
+      "role": "CLIENT",
+      "walletAddress": "0x1111111111111111111111111111111111111111",
+      "createdAt": "2026-08-08T03:44:23.133Z"
+    },
+    {
+      "id": "c5357651-53e2-40d4-8c27-f0b57a5d2c4a",
+      "name": "Demo Freelancer",
+      "email": "freelancer-1786160663151@example.com",
+      "role": "FREELANCER",
+      "walletAddress": "0x2222222222222222222222222222222222222222",
+      "createdAt": "2026-08-08T03:44:23.157Z"
+    },
+    {
+      "id": "06c71d2a-995d-4641-b2f4-346dd59614bd",
+      "name": "Demo Client",
+      "email": "client-1786160728152@example.com",
+      "role": "CLIENT",
+      "walletAddress": "0x1111111111111111111111111111111111111111",
+      "createdAt": "2026-08-08T03:45:28.207Z"
+    },
+    {
+      "id": "3d28b6c0-3011-4129-91df-571997fbb599",
+      "name": "Demo Freelancer",
+      "email": "freelancer-1786160728218@example.com",
+      "role": "FREELANCER",
+      "walletAddress": "0x2222222222222222222222222222222222222222",
+      "createdAt": "2026-08-08T03:45:28.222Z"
+    },
+    {
+      "id": "45e49487-d2c1-4b2f-8e30-9130c848064e",
+      "name": "Demo Client",
+      "email": "client-1786160892248@example.com",
+      "role": "CLIENT",
+      "walletAddress": "0x1111111111111111111111111111111111111111",
+      "createdAt": "2026-08-08T03:48:12.304Z"
+    },
+    {
+      "id": "5e7edc08-81a7-4321-8907-495c14388314",
+      "name": "Demo Freelancer",
+      "email": "freelancer-1786160892321@example.com",
+      "role": "FREELANCER",
+      "walletAddress": "0x2222222222222222222222222222222222222222",
+      "createdAt": "2026-08-08T03:48:12.327Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "c0957c0e-d859-4a08-819d-60302b8881bc",
+      "title": "Ecommerce for startup",
+      "rawDescription": "Need an ecommerce app with login, products, cart, and checkout.",
+      "clientId": "8ae99573-b50c-42b1-a4f1-733c19e845b7",
+      "freelancerId": "029bea15-3e95-46f4-8513-cc156e85171c",
+      "agreementId": "c5dfbc85-5920-4ffe-97cc-6a92799df7b5",
+      "createdAt": "2026-08-08T02:16:33.395Z"
+    },
+    {
+      "id": "9aa937b7-4502-41ec-a21f-3674d4c6fc53",
+      "title": "Demo ecommerce",
+      "rawDescription": "Need an ecommerce app with login, catalog, cart, checkout, and a launch-ready frontend.",
+      "clientId": "1da22e18-b4f7-4819-a5a9-431f8908bc2e",
+      "freelancerId": "60727896-48a4-455f-a089-9f6f97ee61df",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "createdAt": "2026-08-08T02:29:20.382Z"
+    },
+    {
+      "id": "9f1c0efd-d584-43a9-9120-6af1ddc8066b",
+      "title": "Demo ecommerce",
+      "rawDescription": "Need an ecommerce app with login, catalog, cart, checkout, and a launch-ready frontend.",
+      "clientId": "f7d10e92-e4b2-489d-818b-929992532173",
+      "freelancerId": "282e3a55-a05c-4833-b961-e00106596860",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "createdAt": "2026-08-08T03:22:26.162Z"
+    },
+    {
+      "id": "30be37ac-b930-46c1-84b5-a3ca4ff83d18",
+      "title": "Demo ecommerce",
+      "rawDescription": "Need an ecommerce app with login, catalog, cart, checkout, and a launch-ready frontend.",
+      "clientId": "039dfafe-2e3c-4fd3-8bd4-af5f0eede3cc",
+      "freelancerId": "57b1123c-c751-4e8f-b8dd-378dac54e067",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "createdAt": "2026-08-08T03:35:06.066Z"
+    },
+    {
+      "id": "5454e419-9586-4105-ad97-37885703be6b",
+      "title": "Demo ecommerce",
+      "rawDescription": "Need an ecommerce app with login, catalog, cart, checkout, and a launch-ready frontend.",
+      "clientId": "72267c44-02e2-491f-a2b1-3257d8671953",
+      "freelancerId": "f7fe9f81-e0f5-438a-a614-43cc7a72d27b",
+      "agreementId": "668e3e1f-39e0-45a0-bd0c-dd0e12b5d7fe",
+      "createdAt": "2026-08-08T03:39:12.768Z"
+    },
+    {
+      "id": "9bb9f0dc-983d-4a72-abd6-5c9e45c4b83e",
+      "title": "Demo ecommerce",
+      "rawDescription": "Need an ecommerce app with login, catalog, cart, checkout, and a launch-ready frontend.",
+      "clientId": "9c0969b5-fb13-4c3a-be49-959323075d2c",
+      "freelancerId": "37b73a68-578d-4640-bfe9-c1a57021e967",
+      "agreementId": "51b8de09-2597-4081-b272-60a0dfc4390e",
+      "createdAt": "2026-08-08T03:40:31.413Z"
+    },
+    {
+      "id": "bf4510e0-8400-49a4-9312-7e426a6eb022",
+      "title": "Demo ecommerce",
+      "rawDescription": "Need an ecommerce app with login, catalog, cart, checkout, and a launch-ready frontend.",
+      "clientId": "9a4e35e5-e6ef-4ac0-b65e-b1cae0f3f549",
+      "freelancerId": "ca488484-fd6a-4c61-998d-3fa0fe49c74d",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "createdAt": "2026-08-08T03:43:09.985Z"
+    },
+    {
+      "id": "f8e7ddda-0fe2-4c36-919a-f5321356b926",
+      "title": "Demo ecommerce",
+      "rawDescription": "Need an ecommerce app with login, catalog, cart, checkout, and a launch-ready frontend.",
+      "clientId": "150dd12a-1b16-4793-a53c-11be017961b7",
+      "freelancerId": "c5357651-53e2-40d4-8c27-f0b57a5d2c4a",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "createdAt": "2026-08-08T03:44:23.164Z"
+    },
+    {
+      "id": "6eb9f653-154c-4c45-94ce-1cba037b3c9a",
+      "title": "Demo ecommerce",
+      "rawDescription": "Need an ecommerce app with login, catalog, cart, checkout, and a launch-ready frontend.",
+      "clientId": "06c71d2a-995d-4641-b2f4-346dd59614bd",
+      "freelancerId": "3d28b6c0-3011-4129-91df-571997fbb599",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "createdAt": "2026-08-08T03:45:28.227Z"
+    },
+    {
+      "id": "8f8f9713-9f48-4c6d-9283-845ef9918ebf",
+      "title": "Demo ecommerce",
+      "rawDescription": "Need an ecommerce app with login, catalog, cart, checkout, and a launch-ready frontend.",
+      "clientId": "45e49487-d2c1-4b2f-8e30-9130c848064e",
+      "freelancerId": "5e7edc08-81a7-4321-8907-495c14388314",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "createdAt": "2026-08-08T03:48:12.335Z"
+    }
+  ],
+  "agreements": [
+    {
+      "id": "c5dfbc85-5920-4ffe-97cc-6a92799df7b5",
+      "projectId": "c0957c0e-d859-4a08-819d-60302b8881bc",
+      "clientId": "8ae99573-b50c-42b1-a4f1-733c19e845b7",
+      "freelancerId": "029bea15-3e95-46f4-8513-cc156e85171c",
+      "status": "SIGNED",
+      "blockchainStatus": "NOT_STARTED",
+      "latestContractId": "83f181d7-769d-4729-9ac0-3152d3c5837c",
+      "createdAt": "2026-08-08T02:16:33.395Z",
+      "updatedAt": "2026-08-08T02:20:32.340Z"
+    },
+    {
+      "id": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "projectId": "9aa937b7-4502-41ec-a21f-3674d4c6fc53",
+      "clientId": "1da22e18-b4f7-4819-a5a9-431f8908bc2e",
+      "freelancerId": "60727896-48a4-455f-a089-9f6f97ee61df",
+      "status": "ACTIVE",
+      "blockchainStatus": "CONFIRMED",
+      "latestContractId": "4fb47bab-9fac-4f7b-aee8-03b015f9c789",
+      "createdAt": "2026-08-08T02:29:20.382Z",
+      "updatedAt": "2026-08-08T02:29:20.426Z"
+    },
+    {
+      "id": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "projectId": "9f1c0efd-d584-43a9-9120-6af1ddc8066b",
+      "clientId": "f7d10e92-e4b2-489d-818b-929992532173",
+      "freelancerId": "282e3a55-a05c-4833-b961-e00106596860",
+      "status": "ACTIVE",
+      "blockchainStatus": "CONFIRMED",
+      "latestContractId": "7bc85b7c-bba1-45ec-84b0-223f1c5c1044",
+      "createdAt": "2026-08-08T03:22:26.162Z",
+      "updatedAt": "2026-08-08T03:22:33.492Z"
+    },
+    {
+      "id": "673eef09-062b-4779-843e-09892f5efd45",
+      "projectId": "30be37ac-b930-46c1-84b5-a3ca4ff83d18",
+      "clientId": "039dfafe-2e3c-4fd3-8bd4-af5f0eede3cc",
+      "freelancerId": "57b1123c-c751-4e8f-b8dd-378dac54e067",
+      "status": "ACTIVE",
+      "blockchainStatus": "CONFIRMED",
+      "latestContractId": "a0fc1cae-6483-4490-b177-50fb2d9fe8ab",
+      "createdAt": "2026-08-08T03:35:06.066Z",
+      "updatedAt": "2026-08-08T03:35:12.984Z"
+    },
+    {
+      "id": "668e3e1f-39e0-45a0-bd0c-dd0e12b5d7fe",
+      "projectId": "5454e419-9586-4105-ad97-37885703be6b",
+      "clientId": "72267c44-02e2-491f-a2b1-3257d8671953",
+      "freelancerId": "f7fe9f81-e0f5-438a-a614-43cc7a72d27b",
+      "status": "DRAFT",
+      "blockchainStatus": "NOT_STARTED",
+      "latestContractId": null,
+      "createdAt": "2026-08-08T03:39:12.768Z",
+      "updatedAt": "2026-08-08T03:39:12.768Z"
+    },
+    {
+      "id": "51b8de09-2597-4081-b272-60a0dfc4390e",
+      "projectId": "9bb9f0dc-983d-4a72-abd6-5c9e45c4b83e",
+      "clientId": "9c0969b5-fb13-4c3a-be49-959323075d2c",
+      "freelancerId": "37b73a68-578d-4640-bfe9-c1a57021e967",
+      "status": "DRAFT",
+      "blockchainStatus": "NOT_STARTED",
+      "latestContractId": null,
+      "createdAt": "2026-08-08T03:40:31.413Z",
+      "updatedAt": "2026-08-08T03:40:31.413Z"
+    },
+    {
+      "id": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "projectId": "bf4510e0-8400-49a4-9312-7e426a6eb022",
+      "clientId": "9a4e35e5-e6ef-4ac0-b65e-b1cae0f3f549",
+      "freelancerId": "ca488484-fd6a-4c61-998d-3fa0fe49c74d",
+      "status": "ACTIVE",
+      "blockchainStatus": "CONFIRMED",
+      "latestContractId": "20e91c11-2b02-463e-8f1f-1ff9274d9e8c",
+      "createdAt": "2026-08-08T03:43:09.985Z",
+      "updatedAt": "2026-08-08T03:43:30.219Z"
+    },
+    {
+      "id": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "projectId": "f8e7ddda-0fe2-4c36-919a-f5321356b926",
+      "clientId": "150dd12a-1b16-4793-a53c-11be017961b7",
+      "freelancerId": "c5357651-53e2-40d4-8c27-f0b57a5d2c4a",
+      "status": "ACTIVE",
+      "blockchainStatus": "CONFIRMED",
+      "latestContractId": "ab9e0610-da83-4c5e-b87b-5e99ab9f4c31",
+      "createdAt": "2026-08-08T03:44:23.164Z",
+      "updatedAt": "2026-08-08T03:44:39.785Z"
+    },
+    {
+      "id": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "projectId": "6eb9f653-154c-4c45-94ce-1cba037b3c9a",
+      "clientId": "06c71d2a-995d-4641-b2f4-346dd59614bd",
+      "freelancerId": "3d28b6c0-3011-4129-91df-571997fbb599",
+      "status": "ACTIVE",
+      "blockchainStatus": "CONFIRMED",
+      "latestContractId": "a6e2f7b0-1a34-4dd0-849f-b22c6dc6ef4e",
+      "createdAt": "2026-08-08T03:45:28.227Z",
+      "updatedAt": "2026-08-08T03:45:47.565Z"
+    },
+    {
+      "id": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "projectId": "8f8f9713-9f48-4c6d-9283-845ef9918ebf",
+      "clientId": "45e49487-d2c1-4b2f-8e30-9130c848064e",
+      "freelancerId": "5e7edc08-81a7-4321-8907-495c14388314",
+      "status": "ACTIVE",
+      "blockchainStatus": "CONFIRMED",
+      "latestContractId": "c17b16b9-e0b6-4a7c-9819-99282fd1f367",
+      "createdAt": "2026-08-08T03:48:12.335Z",
+      "updatedAt": "2026-08-08T03:48:30.046Z"
+    }
+  ],
+  "agreementSpecifications": [
+    {
+      "id": "7b0bf5d1-c2e2-40e7-9066-9a5ecd6a1af5",
+      "agreementId": "c5dfbc85-5920-4ffe-97cc-6a92799df7b5",
+      "title": "Ecommerce Development",
+      "description": "Build an ecommerce application for a startup client.",
+      "scope": [
+        "Authentication",
+        "Product catalog",
+        "Shopping cart",
+        "Checkout flow"
+      ],
+      "exclusions": [
+        "Mobile application"
+      ],
+      "technologies": [
+        "React",
+        "Node.js"
+      ],
+      "startDate": null,
+      "deadline": null,
+      "totalPrice": 1000,
+      "currency": "USD",
+      "revisions": 2,
+      "assumptions": [
+        "The client provides branding and product copy."
+      ],
+      "createdAt": "2026-08-08T02:20:32.209Z",
+      "updatedAt": "2026-08-08T02:20:32.209Z"
+    },
+    {
+      "id": "f7061a3c-e0f0-4d61-b314-8610741fe94e",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "title": "Ecommerce Development",
+      "description": "Build an ecommerce application for a startup client.",
+      "scope": [
+        "Authentication",
+        "Product catalog",
+        "Shopping cart",
+        "Checkout flow"
+      ],
+      "exclusions": [
+        "Mobile application"
+      ],
+      "technologies": [
+        "React",
+        "Node.js"
+      ],
+      "startDate": null,
+      "deadline": null,
+      "totalPrice": 1000,
+      "currency": "USD",
+      "revisions": 2,
+      "assumptions": [
+        "The client provides branding and product copy."
+      ],
+      "createdAt": "2026-08-08T02:29:20.396Z",
+      "updatedAt": "2026-08-08T02:29:20.396Z"
+    },
+    {
+      "id": "eabce0c7-c494-4ad1-8593-ff7e54299c58",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "title": "Ecommerce Development",
+      "description": "Build an ecommerce application for a startup client.",
+      "scope": [
+        "Authentication",
+        "Product catalog",
+        "Shopping cart",
+        "Checkout flow"
+      ],
+      "exclusions": [
+        "Mobile application"
+      ],
+      "technologies": [
+        "React",
+        "Node.js"
+      ],
+      "startDate": null,
+      "deadline": null,
+      "totalPrice": 1000,
+      "currency": "USD",
+      "revisions": 2,
+      "assumptions": [
+        "The client provides branding and product copy."
+      ],
+      "createdAt": "2026-08-08T03:22:26.169Z",
+      "updatedAt": "2026-08-08T03:22:26.169Z"
+    },
+    {
+      "id": "6472b7b4-1de3-488c-95db-1c2865dfba61",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "title": "Ecommerce Development",
+      "description": "Build an ecommerce application for a startup client.",
+      "scope": [
+        "Authentication",
+        "Product catalog",
+        "Shopping cart",
+        "Checkout flow"
+      ],
+      "exclusions": [
+        "Mobile application"
+      ],
+      "technologies": [
+        "React",
+        "Node.js"
+      ],
+      "startDate": null,
+      "deadline": null,
+      "totalPrice": 1000,
+      "currency": "USD",
+      "revisions": 2,
+      "assumptions": [
+        "The client provides branding and product copy."
+      ],
+      "createdAt": "2026-08-08T03:35:06.074Z",
+      "updatedAt": "2026-08-08T03:35:06.074Z"
+    },
+    {
+      "id": "ff4c3c64-0a92-4bcb-b58c-8de283e43ed4",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "title": "Ecommerce App Development",
+      "description": "Development of a fully functional ecommerce application with user authentication, product catalog, shopping cart, and checkout process, along with a launch-ready frontend.",
+      "scope": [
+        "User login functionality",
+        "Product catalog display",
+        "Shopping cart management",
+        "Checkout process integration",
+        "Frontend development for launch readiness"
+      ],
+      "exclusions": [],
+      "technologies": [],
+      "startDate": null,
+      "deadline": null,
+      "totalPrice": null,
+      "currency": "USD",
+      "revisions": null,
+      "assumptions": [],
+      "createdAt": "2026-08-08T03:43:14.625Z",
+      "updatedAt": "2026-08-08T03:43:14.625Z"
+    },
+    {
+      "id": "2abfa8ef-0ac3-411a-9b1a-7f9f5ff5dd3e",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "title": "Ecommerce App Development",
+      "description": "Development of an ecommerce application that includes user login, product catalog, shopping cart, and checkout functionalities, along with a launch-ready frontend.",
+      "scope": [
+        "User authentication and login",
+        "Product catalog creation",
+        "Shopping cart implementation",
+        "Checkout process development",
+        "Frontend design and implementation"
+      ],
+      "exclusions": [],
+      "technologies": [],
+      "startDate": null,
+      "deadline": null,
+      "totalPrice": null,
+      "currency": "USD",
+      "revisions": null,
+      "assumptions": [],
+      "createdAt": "2026-08-08T03:44:25.340Z",
+      "updatedAt": "2026-08-08T03:44:25.340Z"
+    },
+    {
+      "id": "f5ba2ba9-f9b1-48b3-b500-c38607e6db0d",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "title": "Ecommerce App Development",
+      "description": "Development of a comprehensive ecommerce application that includes user authentication, product catalog, shopping cart, and checkout functionalities, along with a launch-ready frontend.",
+      "scope": [
+        "User login functionality",
+        "Product catalog implementation",
+        "Shopping cart integration",
+        "Checkout process development",
+        "Frontend design and development"
+      ],
+      "exclusions": [],
+      "technologies": [],
+      "startDate": null,
+      "deadline": null,
+      "totalPrice": null,
+      "currency": "USD",
+      "revisions": null,
+      "assumptions": [],
+      "createdAt": "2026-08-08T03:45:31.991Z",
+      "updatedAt": "2026-08-08T03:45:31.991Z"
+    },
+    {
+      "id": "05c91386-1a11-418a-95ce-1d4f956e9db0",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "title": "Ecommerce Application Development",
+      "description": "Development of an ecommerce application that includes user login, product catalog, shopping cart, and checkout functionalities along with a launch-ready frontend.",
+      "scope": [
+        "User login functionality",
+        "Product catalog display",
+        "Shopping cart implementation",
+        "Checkout process",
+        "Frontend development"
+      ],
+      "exclusions": [],
+      "technologies": [],
+      "startDate": null,
+      "deadline": null,
+      "totalPrice": null,
+      "currency": "USD",
+      "revisions": null,
+      "assumptions": [
+        "Client will provide branding assets",
+        "Content for the product catalog will be provided by the client",
+        "Access to hosting environments will be granted"
+      ],
+      "createdAt": "2026-08-08T03:48:16.962Z",
+      "updatedAt": "2026-08-08T03:48:16.962Z"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "83f181d7-769d-4729-9ac0-3152d3c5837c",
+      "agreementId": "c5dfbc85-5920-4ffe-97cc-6a92799df7b5",
+      "version": 1,
+      "content": "# SERVICE AGREEMENT\n\nThis document is a technology demonstration and not legal advice.\n\n## 1. Parties\n\nClient: Startup XYZ\n\nFreelancer: Freelancer Dev\n\n## 2. Objective\n\nThe freelancer will build an ecommerce application for the client.\n\n## 3. Scope\n\n- Authentication\n- Product catalog\n- Shopping cart\n- Checkout flow\n\n## 4. Milestones\n\n### Milestone 1 - Frontend\n\n- Functional login\n- Product catalog\n- Working cart\n- Responsive layout\n\n### Milestone 2 - Backend\n\n- REST API\n- Authentication\n- Product CRUD\n- Documented endpoints\n\n## 5. Price\n\nThe total project price is USD 1000.\n\n## 6. Delivery\n\nMilestones will be submitted through the DevEz backend workflow.\n\n## 7. Acceptance\n\nThe client reviews milestone evidence and approves milestone completion.\n\n## 8. Termination\n\nEither party may stop the demo workflow before blockchain registration.\n",
+      "hash": null,
+      "status": "FINAL",
+      "generatedByAI": true,
+      "createdAt": "2026-08-08T02:20:32.250Z"
+    },
+    {
+      "id": "4fb47bab-9fac-4f7b-aee8-03b015f9c789",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "version": 1,
+      "content": "# SERVICE AGREEMENT\n\nThis document is a technology demonstration and not legal advice.\n\n## 1. Parties\n\nClient: Startup XYZ\n\nFreelancer: Freelancer Dev\n\n## 2. Objective\n\nThe freelancer will build an ecommerce application for the client.\n\n## 3. Scope\n\n- Authentication\n- Product catalog\n- Shopping cart\n- Checkout flow\n\n## 4. Milestones\n\n### Milestone 1 - Frontend\n\n- Functional login\n- Product catalog\n- Working cart\n- Responsive layout\n\n### Milestone 2 - Backend\n\n- REST API\n- Authentication\n- Product CRUD\n- Documented endpoints\n\n## 5. Price\n\nThe total project price is USD 1000.\n\n## 6. Delivery\n\nMilestones will be submitted through the DevEz backend workflow.\n\n## 7. Acceptance\n\nThe client reviews milestone evidence and approves milestone completion.\n\n## 8. Termination\n\nEither party may stop the demo workflow before blockchain registration.\n",
+      "hash": "0xa0bb03d12a30a1993b8b2b2358b235688d345615dec9f3e9a708d2af35864023",
+      "status": "FINAL",
+      "generatedByAI": true,
+      "createdAt": "2026-08-08T02:29:20.405Z"
+    },
+    {
+      "id": "7bc85b7c-bba1-45ec-84b0-223f1c5c1044",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "version": 1,
+      "content": "# SERVICE AGREEMENT\n\nThis document is a technology demonstration and not legal advice.\n\n## 1. Parties\n\nClient: Startup XYZ\n\nFreelancer: Freelancer Dev\n\n## 2. Objective\n\nThe freelancer will build an ecommerce application for the client.\n\n## 3. Scope\n\n- Authentication\n- Product catalog\n- Shopping cart\n- Checkout flow\n\n## 4. Milestones\n\n### Milestone 1 - Frontend\n\n- Functional login\n- Product catalog\n- Working cart\n- Responsive layout\n\n### Milestone 2 - Backend\n\n- REST API\n- Authentication\n- Product CRUD\n- Documented endpoints\n\n## 5. Price\n\nThe total project price is USD 1000.\n\n## 6. Delivery\n\nMilestones will be submitted through the DevEz backend workflow.\n\n## 7. Acceptance\n\nThe client reviews milestone evidence and approves milestone completion.\n\n## 8. Termination\n\nEither party may stop the demo workflow before blockchain registration.\n",
+      "hash": "0xa0bb03d12a30a1993b8b2b2358b235688d345615dec9f3e9a708d2af35864023",
+      "status": "FINAL",
+      "generatedByAI": true,
+      "createdAt": "2026-08-08T03:22:26.174Z"
+    },
+    {
+      "id": "a0fc1cae-6483-4490-b177-50fb2d9fe8ab",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "version": 1,
+      "content": "# SERVICE AGREEMENT\n\nThis document is a technology demonstration and not legal advice.\n\n## 1. Parties\n\nClient: Startup XYZ\n\nFreelancer: Freelancer Dev\n\n## 2. Objective\n\nThe freelancer will build an ecommerce application for the client.\n\n## 3. Scope\n\n- Authentication\n- Product catalog\n- Shopping cart\n- Checkout flow\n\n## 4. Milestones\n\n### Milestone 1 - Frontend\n\n- Functional login\n- Product catalog\n- Working cart\n- Responsive layout\n\n### Milestone 2 - Backend\n\n- REST API\n- Authentication\n- Product CRUD\n- Documented endpoints\n\n## 5. Price\n\nThe total project price is USD 1000.\n\n## 6. Delivery\n\nMilestones will be submitted through the DevEz backend workflow.\n\n## 7. Acceptance\n\nThe client reviews milestone evidence and approves milestone completion.\n\n## 8. Termination\n\nEither party may stop the demo workflow before blockchain registration.\n",
+      "hash": "0xa0bb03d12a30a1993b8b2b2358b235688d345615dec9f3e9a708d2af35864023",
+      "status": "FINAL",
+      "generatedByAI": true,
+      "createdAt": "2026-08-08T03:35:06.082Z"
+    },
+    {
+      "id": "20e91c11-2b02-463e-8f1f-1ff9274d9e8c",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "version": 1,
+      "content": "# Service Agreement\n\n## Agreement Details\n\n- **Agreement ID**: `5e4116e5-8767-4573-a26a-fff8f3e923b0`\n- **Project ID**: `bf4510e0-8400-49a4-9312-7e426a6eb022`\n- **Client**: [Demo Client](mailto:client-1786160589877@example.com)\n    - **Wallet Address**: `0x1111111111111111111111111111111111111111`\n- **Freelancer**: [Demo Freelancer](mailto:freelancer-1786160589970@example.com)\n    - **Wallet Address**: `0x2222222222222222222222222222222222222222`\n- **Status**: STRUCTURED\n- **Blockchain Status**: NOT_STARTED\n- **Created At**: August 8, 2026\n- **Updated At**: August 8, 2026\n\n## Project Title\n\n**Ecommerce App Development**\n\n## Project Description\n\nDevelopment of a fully functional ecommerce application with user authentication, product catalog, shopping cart, and checkout process, along with a launch-ready frontend.\n\n## Scope of Work\n\n- User login functionality\n- Product catalog display\n- Shopping cart management\n- Checkout process integration\n- Frontend development for launch readiness\n\n## Milestones\n\n1. **Project Setup**\n   - **Description**: Initial project setup including repository and environment configuration.\n   - **Acceptance Criteria**:\n     - Project repository is created\n     - Development environment is configured\n   - **Status**: PENDING\n\n2. **User Authentication**\n   - **Description**: Implementation of user login and registration features.\n   - **Acceptance Criteria**:\n     - Users can create an account\n     - Users can log in and log out\n   - **Status**: PENDING\n\n3. **Product Catalog**\n   - **Description**: Development of the product catalog page displaying available products.\n   - **Acceptance Criteria**:\n     - Products are displayed with images and descriptions\n     - Catalog is responsive and user-friendly\n   - **Status**: PENDING\n\n4. **Shopping Cart & Checkout**\n   - **Description**: Integration of shopping cart functionality and checkout process.\n   - **Acceptance Criteria**:\n     - Users can add and remove products from the cart\n     - Checkout process is functional with order confirmation\n   - **Status**: PENDING\n\n5. **Frontend Launch**\n   - **Description**: Finalization of the frontend for deployment.\n   - **Acceptance Criteria**:\n     - Frontend is fully functional\n     - Application is ready for launch\n   - **Status**: PENDING\n\n## Disclaimer\n\nThis service agreement is a technology demonstration only and does not constitute legal advice. Participants are encouraged to seek independent legal counsel for any legal questions or concerns they may have. \n\n---\n\nThis document serves only as a record of the agreement specifications for the hackathon MVP and should not be treated as a binding contract.\n\n---\n\nThis document is a technology demonstration and not legal advice.\n",
+      "hash": "0xa48d9247407d0c31180c9a8da005a80fd662441855b58308e021e0a95440b653",
+      "status": "FINAL",
+      "generatedByAI": true,
+      "createdAt": "2026-08-08T03:43:23.170Z"
+    },
+    {
+      "id": "ab9e0610-da83-4c5e-b87b-5e99ab9f4c31",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "version": 1,
+      "content": "# Service Agreement for Ecommerce App Development\n\n**Agreement ID:** 5f498518-efab-4895-9671-bb9aababa2a6  \n**Project ID:** f8e7ddda-0fe2-4c36-919a-f5321356b926  \n**Client ID:** 150dd12a-1b16-4793-a53c-11be017961b7  \n**Freelancer ID:** c5357651-53e2-40d4-8c27-f0b57a5d2c4a  \n**Status:** Structured  \n**Blockchain Status:** Not Started  \n\n### Disclaimer\nThis agreement represents a technology demonstration and is not intended to be legal advice. Please seek professional legal counsel for any legal inquiries or issues.\n\n## Project Overview\n\n**Title:** Ecommerce App Development  \n**Description:** Development of an ecommerce application that includes user login, product catalog, shopping cart, and checkout functionalities, along with a launch-ready frontend.\n\n### Scope of Work\n- User authentication and login\n- Product catalog creation\n- Shopping cart implementation\n- Checkout process development\n- Frontend design and implementation\n\n### Exclusions\n- None specified\n\n## Milestones\n\n| Milestone Title                              | Description                                | Status   |\n|----------------------------------------------|--------------------------------------------|----------|\n| User authentication and login                | Deliver User authentication and login.     | PENDING  |\n| Product catalog creation                     | Deliver Product catalog creation.          | PENDING  |\n| Shopping cart implementation                 | Deliver Shopping cart implementation.      | PENDING  |\n| Checkout process development                 | Deliver Checkout process development.      | PENDING  |\n| Frontend design and implementation           | Deliver Frontend design and implementation. | PENDING  |\n\n## Client Information\n- **Client Name:** Demo Client\n- **Email:** client-1786160663047@example.com\n- **Wallet Address:** `0x1111111111111111111111111111111111111111`\n\n## Freelancer Information\n- **Freelancer Name:** Demo Freelancer\n- **Email:** freelancer-1786160663151@example.com\n- **Wallet Address:** `0x2222222222222222222222222222222222222222`\n\n### Agreement Timeline\n- **Created At:** 2026-08-08T03:44:23.164Z  \n- **Updated At:** 2026-08-08T03:44:25.340Z  \n\n--- \n\nThis document outlines the basic terms and conditions for the ecommerce application project as discussed. Please ensure that all parties understand the terms laid out within this service agreement.\n\n---\n\nThis document is a technology demonstration and not legal advice.\n",
+      "hash": "0x41d42b3be02e71e5ca35bb2fe8ebfee9c8d4c50f7290f41dfeed4a3ce198899e",
+      "status": "FINAL",
+      "generatedByAI": true,
+      "createdAt": "2026-08-08T03:44:32.743Z"
+    },
+    {
+      "id": "a6e2f7b0-1a34-4dd0-849f-b22c6dc6ef4e",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "version": 1,
+      "content": "# Service Agreement for Ecommerce App Development\n\n**Agreement ID:** 609f2a5c-a0e6-4c57-bc89-ec757f15154b  \n**Project ID:** 6eb9f653-154c-4c45-94ce-1cba037b3c9a  \n\n---\n\n## Parties Involved\n\n**Client:**  \n- **Name:** Demo Client  \n- **Email:** [client-1786160728152@example.com](mailto:client-1786160728152@example.com)  \n- **Wallet Address:** 0x1111111111111111111111111111111111111111  \n\n**Freelancer:**  \n- **Name:** Demo Freelancer  \n- **Email:** [freelancer-1786160728218@example.com](mailto:freelancer-1786160728218@example.com)  \n- **Wallet Address:** 0x2222222222222222222222222222222222222222  \n\n---\n\n## Project Description\n\n**Title:** Ecommerce App Development  \n**Description:** Development of a comprehensive ecommerce application that includes user authentication, product catalog, shopping cart, and checkout functionalities, along with a launch-ready frontend.\n\n### Scope of Work\n- User login functionality\n- Product catalog implementation\n- Shopping cart integration\n- Checkout process development\n- Frontend design and development\n\n### Exclusions\n- None stated\n\n---\n\n## Milestones\n\n### 1. Project Kickoff  \n- **Description:** Initial planning and requirements gathering.  \n- **Status:** PENDING  \n- **Acceptance Criteria:** Project Kickoff  \n\n### 2. Frontend Development  \n- **Description:** Completion of the frontend design, including user interface for catalog and cart.  \n- **Status:** PENDING  \n- **Acceptance Criteria:** Frontend Development  \n\n### 3. Backend Development  \n- **Description:** Development of backend services for authentication, catalog, and checkout.  \n- **Status:** PENDING  \n- **Acceptance Criteria:** Backend Development  \n\n### 4. Testing and Quality Assurance  \n- **Description:** Testing the application for bugs and ensuring all functionalities work as intended.  \n- **Status:** PENDING  \n- **Acceptance Criteria:** Testing and Quality Assurance  \n\n### 5. Launch  \n- **Description:** Deployment of the application to a live environment.  \n- **Status:** PENDING  \n- **Acceptance Criteria:** Launch  \n\n---\n\n## Disclaimer\n\nThis document is intended as a technology demonstration only and should not be construed as legal advice. If you require legal assurance, please consult a qualified attorney.\n\n---\n\n## Agreement Status\n- **Current Status:** STRUCTURED  \n- **Blockchain Status:** NOT_STARTED  \n\n### Creation and Update\n- **Created At:** August 8, 2026  \n- **Updated At:** August 8, 2026  \n\n--- \n\n**Please review this agreement carefully and contact your representative for any modifications or confirmations.**\n\n---\n\nThis document is a technology demonstration and not legal advice.\n",
+      "hash": "0x280a9a1f7f8aa4465bed959d2e2d5959051867366c8ce04a5e027831cee57e48",
+      "status": "FINAL",
+      "generatedByAI": true,
+      "createdAt": "2026-08-08T03:45:40.601Z"
+    },
+    {
+      "id": "c17b16b9-e0b6-4a7c-9819-99282fd1f367",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "version": 1,
+      "content": "# Service Agreement\n\n**Project Title:** Ecommerce Application Development  \n**Agreement ID:** 913b7345-7e7d-4d04-841f-87ad5a8850dc  \n**Status:** Structured  \n**Creation Date:** August 8, 2026  \n\n## Parties Involved\n\n### Client\n- **Name:** Demo Client\n- **Email:** client-1786160892248@example.com\n- **Wallet Address:** 0x1111111111111111111111111111111111111111\n\n### Freelancer\n- **Name:** Demo Freelancer\n- **Email:** freelancer-1786160892321@example.com\n- **Wallet Address:** 0x2222222222222222222222222222222222222222\n\n## Project Overview\n\n**Description:** Development of an ecommerce application that includes user login, product catalog, shopping cart, and checkout functionalities along with a launch-ready frontend.\n\n### Scope of Work\n- User login functionality\n- Product catalog display\n- Shopping cart implementation\n- Checkout process\n- Frontend development\n\n### Assumptions\n- Client will provide branding assets\n- Content for the product catalog will be provided by the client\n- Access to hosting environments will be granted\n\n## Milestones\n\n1. **Initial Design**\n   - **Description:** Complete the design phase of the application including wireframes and user interface design.\n   - **Acceptance Criteria:**\n     - Approval of design mockups\n     - Design meets all specified requirements\n   - **Status:** Pending\n\n2. **Development Phase**\n   - **Description:** Develop the backend functionalities including login, catalog, cart, and checkout.\n   - **Acceptance Criteria:**\n     - All functionalities are implemented and tested\n     - User acceptance testing completed\n   - **Status:** Pending\n\n3. **Frontend Integration**\n   - **Description:** Integrate frontend with backend and ensure responsive design.\n   - **Acceptance Criteria:**\n     - Frontend fully operational with backend\n     - Website is responsive across devices\n   - **Status:** Pending\n\n4. **Launch Preparation**\n   - **Description:** Prepare the application for launch, including deployment and final testing.\n   - **Acceptance Criteria:**\n     - Application is deployed successfully\n     - Final functionality testing completed\n   - **Status:** Pending\n\n## Disclaimer\nThis document is generated for demonstration purposes only and does not constitute legal advice. Please consult a qualified legal professional for any contract-related inquiries or concerns.\n\n---\n\n*This document is a technology demonstration for the hackathon MVP and is not a legally binding contract.*\n\n---\n\nThis document is a technology demonstration and not legal advice.\n",
+      "hash": "0x0cd09d82241eb52105deefabcfae1df9934a4c8a489e4d219f62dc0c8fe118fe",
+      "status": "FINAL",
+      "generatedByAI": true,
+      "createdAt": "2026-08-08T03:48:22.914Z"
+    }
+  ],
+  "agreementAcceptances": [
+    {
+      "id": "79952e4d-3b0b-4474-b904-fdc3b68a6040",
+      "agreementId": "c5dfbc85-5920-4ffe-97cc-6a92799df7b5",
+      "userId": "8ae99573-b50c-42b1-a4f1-733c19e845b7",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T02:20:32.312Z"
+    },
+    {
+      "id": "ca7ee9e4-05a3-48a4-8220-8dc8ba57ddb6",
+      "agreementId": "c5dfbc85-5920-4ffe-97cc-6a92799df7b5",
+      "userId": "029bea15-3e95-46f4-8513-cc156e85171c",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T02:20:32.340Z"
+    },
+    {
+      "id": "553657c9-63dd-4d90-9011-5432d7e6b5e1",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "userId": "1da22e18-b4f7-4819-a5a9-431f8908bc2e",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T02:29:20.414Z"
+    },
+    {
+      "id": "6eeab366-1fe5-4f1a-abfb-306492d81b0a",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "userId": "60727896-48a4-455f-a089-9f6f97ee61df",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T02:29:20.423Z"
+    },
+    {
+      "id": "df182d53-1831-4543-b99b-d9a39a4e98b8",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "userId": "f7d10e92-e4b2-489d-818b-929992532173",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:22:26.178Z"
+    },
+    {
+      "id": "4f5a77db-f9eb-4af5-a68c-3ce0f5e64fa2",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "userId": "282e3a55-a05c-4833-b961-e00106596860",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:22:26.181Z"
+    },
+    {
+      "id": "3b4c4d7a-ec4b-4f1e-a748-112e2523fc08",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "userId": "039dfafe-2e3c-4fd3-8bd4-af5f0eede3cc",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:35:06.088Z"
+    },
+    {
+      "id": "a2378850-046a-4917-9a15-40817506f933",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "userId": "57b1123c-c751-4e8f-b8dd-378dac54e067",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:35:06.093Z"
+    },
+    {
+      "id": "0ccfbe3c-b10b-430d-ac3b-ab8fec09623a",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "userId": "9a4e35e5-e6ef-4ac0-b65e-b1cae0f3f549",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:43:23.182Z"
+    },
+    {
+      "id": "1dcccf0f-f3b2-4401-8bcf-e9befa64d56c",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "userId": "ca488484-fd6a-4c61-998d-3fa0fe49c74d",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:43:23.188Z"
+    },
+    {
+      "id": "3fcc3db7-1e0e-47be-b0be-321ed67485c6",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "userId": "150dd12a-1b16-4793-a53c-11be017961b7",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:44:32.752Z"
+    },
+    {
+      "id": "50086e12-3cf6-468a-ae81-361b2463d15a",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "userId": "c5357651-53e2-40d4-8c27-f0b57a5d2c4a",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:44:32.759Z"
+    },
+    {
+      "id": "ff36c776-f487-4eb9-936e-4e495260ac4d",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "userId": "06c71d2a-995d-4641-b2f4-346dd59614bd",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:45:40.609Z"
+    },
+    {
+      "id": "71751e95-2205-4c1f-b9b3-8c7998133be4",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "userId": "3d28b6c0-3011-4129-91df-571997fbb599",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:45:40.616Z"
+    },
+    {
+      "id": "2e5d82a6-7597-4ab1-b526-cf83256b94c5",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "userId": "45e49487-d2c1-4b2f-8e30-9130c848064e",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:48:22.923Z"
+    },
+    {
+      "id": "525a60d8-e6d2-4f5b-ae63-db52467aee52",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "userId": "5e7edc08-81a7-4321-8907-495c14388314",
+      "accepted": true,
+      "walletAddress": null,
+      "acceptedAt": "2026-08-08T03:48:22.934Z"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "8c612d08-ec68-46b8-bace-ba60c4564fad",
+      "agreementId": "c5dfbc85-5920-4ffe-97cc-6a92799df7b5",
+      "title": "Frontend",
+      "description": "Implement the ecommerce user interface.",
+      "amount": 400,
+      "position": 1,
+      "acceptanceCriteria": [
+        "Functional login",
+        "Product catalog",
+        "Working cart",
+        "Responsive layout"
+      ],
+      "status": "AI_REVIEWED",
+      "blockchainMilestoneId": null,
+      "createdAt": "2026-08-08T02:20:32.209Z",
+      "updatedAt": "2026-08-08T02:20:47.541Z"
+    },
+    {
+      "id": "2bb78153-aad8-4053-9640-5fd8d4d2ce78",
+      "agreementId": "c5dfbc85-5920-4ffe-97cc-6a92799df7b5",
+      "title": "Backend",
+      "description": "Implement the ecommerce API and data flows.",
+      "amount": 600,
+      "position": 2,
+      "acceptanceCriteria": [
+        "REST API",
+        "Authentication",
+        "Product CRUD",
+        "Documented endpoints"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": null,
+      "createdAt": "2026-08-08T02:20:32.209Z",
+      "updatedAt": "2026-08-08T02:20:32.209Z"
+    },
+    {
+      "id": "f04372c3-19c3-4ea4-a554-34f61b70c5c4",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "title": "Frontend",
+      "description": "Implement the ecommerce user interface.",
+      "amount": 400,
+      "position": 1,
+      "acceptanceCriteria": [
+        "Functional login",
+        "Product catalog",
+        "Working cart",
+        "Responsive layout"
+      ],
+      "status": "APPROVED",
+      "blockchainMilestoneId": 0,
+      "createdAt": "2026-08-08T02:29:20.396Z",
+      "updatedAt": "2026-08-08T02:29:20.458Z",
+      "blockchainTransactionHash": "0x4f355776c3549ffba1c473e0f218cf4a63e95e8339efc38bc982149d1b2e6564",
+      "blockchainBlockNumber": 1328895862
+    },
+    {
+      "id": "64fd5841-96f9-4614-9352-c6f46eb61742",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "title": "Backend",
+      "description": "Implement the ecommerce API and data flows.",
+      "amount": 600,
+      "position": 2,
+      "acceptanceCriteria": [
+        "REST API",
+        "Authentication",
+        "Product CRUD",
+        "Documented endpoints"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 1,
+      "createdAt": "2026-08-08T02:29:20.396Z",
+      "updatedAt": "2026-08-08T02:29:20.426Z"
+    },
+    {
+      "id": "b5ddd6f2-b0af-4234-a5e1-1f6a04837d2a",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "title": "Frontend",
+      "description": "Implement the ecommerce user interface.",
+      "amount": 400,
+      "position": 1,
+      "acceptanceCriteria": [
+        "Functional login",
+        "Product catalog",
+        "Working cart",
+        "Responsive layout"
+      ],
+      "status": "APPROVED",
+      "blockchainMilestoneId": 0,
+      "createdAt": "2026-08-08T03:22:26.169Z",
+      "updatedAt": "2026-08-08T03:22:40.280Z",
+      "blockchainTransactionHash": "0x075f5fca6d88e021eec4b4577024e31118607a538b96efc52250af8382dcd5bc",
+      "blockchainBlockNumber": 295890211
+    },
+    {
+      "id": "216c8efa-a1d9-4f2d-9f5b-2c3c34b4e29e",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "title": "Backend",
+      "description": "Implement the ecommerce API and data flows.",
+      "amount": 600,
+      "position": 2,
+      "acceptanceCriteria": [
+        "REST API",
+        "Authentication",
+        "Product CRUD",
+        "Documented endpoints"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 1,
+      "createdAt": "2026-08-08T03:22:26.169Z",
+      "updatedAt": "2026-08-08T03:22:33.492Z"
+    },
+    {
+      "id": "24962302-16d8-4cfc-82cc-e8b2ad82a553",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "title": "Frontend",
+      "description": "Implement the ecommerce user interface.",
+      "amount": 400,
+      "position": 1,
+      "acceptanceCriteria": [
+        "Functional login",
+        "Product catalog",
+        "Working cart",
+        "Responsive layout"
+      ],
+      "status": "APPROVED",
+      "blockchainMilestoneId": 0,
+      "createdAt": "2026-08-08T03:35:06.074Z",
+      "updatedAt": "2026-08-08T03:35:19.550Z",
+      "blockchainTransactionHash": "0xf7e965c7653be7d35e150866e15878058c651f65aa7f230bb5ce795078f6a06e",
+      "blockchainBlockNumber": 295893182
+    },
+    {
+      "id": "fb8f519c-80cf-48e3-bf78-63a260e1ecaa",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "title": "Backend",
+      "description": "Implement the ecommerce API and data flows.",
+      "amount": 600,
+      "position": 2,
+      "acceptanceCriteria": [
+        "REST API",
+        "Authentication",
+        "Product CRUD",
+        "Documented endpoints"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 1,
+      "createdAt": "2026-08-08T03:35:06.074Z",
+      "updatedAt": "2026-08-08T03:35:12.984Z"
+    },
+    {
+      "id": "05aa9993-e1b3-4ccf-a60c-10024d2934e3",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "title": "Project Setup",
+      "description": "Initial project setup including repository and environment configuration.",
+      "amount": null,
+      "position": 1,
+      "acceptanceCriteria": [
+        "Project repository is created",
+        "Development environment is configured"
+      ],
+      "status": "SUBMITTED",
+      "blockchainMilestoneId": 0,
+      "createdAt": "2026-08-08T03:43:14.625Z",
+      "updatedAt": "2026-08-08T03:43:30.229Z"
+    },
+    {
+      "id": "ec2634b6-d665-440b-ac9e-a7e39adc3927",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "title": "User Authentication",
+      "description": "Implementation of user login and registration features.",
+      "amount": null,
+      "position": 2,
+      "acceptanceCriteria": [
+        "Users can create an account",
+        "Users can log in and log out"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 1,
+      "createdAt": "2026-08-08T03:43:14.625Z",
+      "updatedAt": "2026-08-08T03:43:30.219Z"
+    },
+    {
+      "id": "3519ebea-9a1d-454b-a406-85e274c7f4e2",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "title": "Product Catalog",
+      "description": "Development of the product catalog page displaying available products.",
+      "amount": null,
+      "position": 3,
+      "acceptanceCriteria": [
+        "Products are displayed with images and descriptions",
+        "Catalog is responsive and user-friendly"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 2,
+      "createdAt": "2026-08-08T03:43:14.625Z",
+      "updatedAt": "2026-08-08T03:43:30.219Z"
+    },
+    {
+      "id": "a133dae6-a34c-40b4-9b30-cd3d84cdb58d",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "title": "Shopping Cart & Checkout",
+      "description": "Integration of shopping cart functionality and checkout process.",
+      "amount": null,
+      "position": 4,
+      "acceptanceCriteria": [
+        "Users can add and remove products from the cart",
+        "Checkout process is functional with order confirmation"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 3,
+      "createdAt": "2026-08-08T03:43:14.625Z",
+      "updatedAt": "2026-08-08T03:43:30.219Z"
+    },
+    {
+      "id": "841ca079-e333-490c-ad5d-bb917af98179",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "title": "Frontend Launch",
+      "description": "Finalization of the frontend for deployment.",
+      "amount": null,
+      "position": 5,
+      "acceptanceCriteria": [
+        "Frontend is fully functional",
+        "Application is ready for launch"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 4,
+      "createdAt": "2026-08-08T03:43:14.625Z",
+      "updatedAt": "2026-08-08T03:43:30.219Z"
+    },
+    {
+      "id": "c5438d31-bbd9-4306-b913-fc08f9b308db",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "title": "User authentication and login",
+      "description": "Deliver User authentication and login.",
+      "amount": null,
+      "position": 1,
+      "acceptanceCriteria": [
+        "User authentication and login"
+      ],
+      "status": "APPROVED",
+      "blockchainMilestoneId": 0,
+      "createdAt": "2026-08-08T03:44:25.340Z",
+      "updatedAt": "2026-08-08T03:44:47.903Z",
+      "blockchainTransactionHash": "0x37bd5ebf71b05117fd0e0402c984193fa232a41d3d646b9ee1b3f1017dd1a462",
+      "blockchainBlockNumber": 295895395
+    },
+    {
+      "id": "be3b93a1-6466-43eb-90f3-e1d0df2ca6f0",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "title": "Product catalog creation",
+      "description": "Deliver Product catalog creation.",
+      "amount": null,
+      "position": 2,
+      "acceptanceCriteria": [
+        "Product catalog creation"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 1,
+      "createdAt": "2026-08-08T03:44:25.340Z",
+      "updatedAt": "2026-08-08T03:44:39.785Z"
+    },
+    {
+      "id": "da464f77-944d-43fe-82ea-639a0dad3cca",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "title": "Shopping cart implementation",
+      "description": "Deliver Shopping cart implementation.",
+      "amount": null,
+      "position": 3,
+      "acceptanceCriteria": [
+        "Shopping cart implementation"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 2,
+      "createdAt": "2026-08-08T03:44:25.340Z",
+      "updatedAt": "2026-08-08T03:44:39.785Z"
+    },
+    {
+      "id": "76abfed4-c928-4a9c-9ac7-2dc3cfd632f6",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "title": "Checkout process development",
+      "description": "Deliver Checkout process development.",
+      "amount": null,
+      "position": 4,
+      "acceptanceCriteria": [
+        "Checkout process development"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 3,
+      "createdAt": "2026-08-08T03:44:25.340Z",
+      "updatedAt": "2026-08-08T03:44:39.785Z"
+    },
+    {
+      "id": "4fedf336-671f-4e1b-aee4-f5887692897f",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "title": "Frontend design and implementation",
+      "description": "Deliver Frontend design and implementation.",
+      "amount": null,
+      "position": 5,
+      "acceptanceCriteria": [
+        "Frontend design and implementation"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 4,
+      "createdAt": "2026-08-08T03:44:25.340Z",
+      "updatedAt": "2026-08-08T03:44:39.785Z"
+    },
+    {
+      "id": "502e04fa-ff80-4993-885b-7bcd96a0d963",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "title": "Project Kickoff",
+      "description": "Initial planning and requirements gathering.",
+      "amount": null,
+      "position": 1,
+      "acceptanceCriteria": [
+        "Project Kickoff"
+      ],
+      "status": "APPROVED",
+      "blockchainMilestoneId": 0,
+      "createdAt": "2026-08-08T03:45:31.991Z",
+      "updatedAt": "2026-08-08T03:45:55.653Z",
+      "blockchainTransactionHash": "0x3cebea4607a6cbc78ad088a976d9678dbe959c14c040ef50e1880fa05e3e67b1",
+      "blockchainBlockNumber": 295895658
+    },
+    {
+      "id": "5233b619-8c56-4229-87df-b9daa3a440cd",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "title": "Frontend Development",
+      "description": "Completion of the frontend design, including user interface for catalog and cart.",
+      "amount": null,
+      "position": 2,
+      "acceptanceCriteria": [
+        "Frontend Development"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 1,
+      "createdAt": "2026-08-08T03:45:31.991Z",
+      "updatedAt": "2026-08-08T03:45:47.565Z"
+    },
+    {
+      "id": "d29e1f81-2bf0-4fc9-9172-cfa4149a0c01",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "title": "Backend Development",
+      "description": "Development of backend services for authentication, catalog, and checkout.",
+      "amount": null,
+      "position": 3,
+      "acceptanceCriteria": [
+        "Backend Development"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 2,
+      "createdAt": "2026-08-08T03:45:31.991Z",
+      "updatedAt": "2026-08-08T03:45:47.565Z"
+    },
+    {
+      "id": "00049152-d22a-4aff-b0f8-2aca33d9a7e4",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "title": "Testing and Quality Assurance",
+      "description": "Testing the application for bugs and ensuring all functionalities work as intended.",
+      "amount": null,
+      "position": 4,
+      "acceptanceCriteria": [
+        "Testing and Quality Assurance"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 3,
+      "createdAt": "2026-08-08T03:45:31.991Z",
+      "updatedAt": "2026-08-08T03:45:47.565Z"
+    },
+    {
+      "id": "4cb1bd37-12e7-419e-a7cb-660fd2ef8da7",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "title": "Launch",
+      "description": "Deployment of the application to a live environment.",
+      "amount": null,
+      "position": 5,
+      "acceptanceCriteria": [
+        "Launch"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 4,
+      "createdAt": "2026-08-08T03:45:31.991Z",
+      "updatedAt": "2026-08-08T03:45:47.565Z"
+    },
+    {
+      "id": "de8ae66a-54b4-46c9-a551-1f155c123cab",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "title": "Initial Design",
+      "description": "Complete the design phase of the application including wireframes and user interface design.",
+      "amount": null,
+      "position": 1,
+      "acceptanceCriteria": [
+        "Approval of design mockups",
+        "Design meets all specified requirements"
+      ],
+      "status": "APPROVED",
+      "blockchainMilestoneId": 0,
+      "createdAt": "2026-08-08T03:48:16.962Z",
+      "updatedAt": "2026-08-08T03:48:38.348Z",
+      "blockchainTransactionHash": "0x97f59dd01233a8147e36a845280051e80c9e774ad39666c617bea964005c3bc2",
+      "blockchainBlockNumber": 295896278
+    },
+    {
+      "id": "edb97bc1-f273-404d-9eee-45752862fbda",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "title": "Development Phase",
+      "description": "Develop the backend functionalities including login, catalog, cart, and checkout.",
+      "amount": null,
+      "position": 2,
+      "acceptanceCriteria": [
+        "All functionalities are implemented and tested",
+        "User acceptance testing completed"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 1,
+      "createdAt": "2026-08-08T03:48:16.962Z",
+      "updatedAt": "2026-08-08T03:48:30.046Z"
+    },
+    {
+      "id": "74703a39-1735-4ee8-87f3-31b40f91cbaa",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "title": "Frontend Integration",
+      "description": "Integrate frontend with backend and ensure responsive design.",
+      "amount": null,
+      "position": 3,
+      "acceptanceCriteria": [
+        "Frontend fully operational with backend",
+        "Website is responsive across devices"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 2,
+      "createdAt": "2026-08-08T03:48:16.962Z",
+      "updatedAt": "2026-08-08T03:48:30.046Z"
+    },
+    {
+      "id": "9e2b029f-98ae-4636-8a1b-0c8c5993aab1",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "title": "Launch Preparation",
+      "description": "Prepare the application for launch, including deployment and final testing.",
+      "amount": null,
+      "position": 4,
+      "acceptanceCriteria": [
+        "Application is deployed successfully",
+        "Final functionality testing completed"
+      ],
+      "status": "PENDING",
+      "blockchainMilestoneId": 3,
+      "createdAt": "2026-08-08T03:48:16.962Z",
+      "updatedAt": "2026-08-08T03:48:30.046Z"
+    }
+  ],
+  "deliverables": [
+    {
+      "id": "f10b12a8-32c1-4eca-b49f-9a9a1b0dae66",
+      "milestoneId": "8c612d08-ec68-46b8-bace-ba60c4564fad",
+      "submittedBy": "029bea15-3e95-46f4-8513-cc156e85171c",
+      "description": "Frontend done",
+      "repositoryUrl": "https://github.com/example/project",
+      "deploymentUrl": "https://demo.example.com",
+      "commitHash": null,
+      "submittedAt": "2026-08-08T02:20:47.502Z"
+    },
+    {
+      "id": "bda10982-5165-4474-af4b-4348d2b474fa",
+      "milestoneId": "f04372c3-19c3-4ea4-a554-34f61b70c5c4",
+      "submittedBy": "60727896-48a4-455f-a089-9f6f97ee61df",
+      "description": "Frontend completed and deployed.",
+      "repositoryUrl": "https://github.com/example/project",
+      "deploymentUrl": "https://demo.example.com",
+      "commitHash": null,
+      "submittedAt": "2026-08-08T02:29:20.435Z"
+    },
+    {
+      "id": "e23fcde4-12f3-41a8-9ebb-35508fca4c9f",
+      "milestoneId": "b5ddd6f2-b0af-4234-a5e1-1f6a04837d2a",
+      "submittedBy": "282e3a55-a05c-4833-b961-e00106596860",
+      "description": "Frontend completed and deployed.",
+      "repositoryUrl": "https://github.com/example/project",
+      "deploymentUrl": "https://demo.example.com",
+      "commitHash": null,
+      "submittedAt": "2026-08-08T03:22:33.499Z"
+    },
+    {
+      "id": "c9047e53-d232-430f-9a71-15e29103cb87",
+      "milestoneId": "24962302-16d8-4cfc-82cc-e8b2ad82a553",
+      "submittedBy": "57b1123c-c751-4e8f-b8dd-378dac54e067",
+      "description": "Frontend completed and deployed.",
+      "repositoryUrl": "https://github.com/example/project",
+      "deploymentUrl": "https://demo.example.com",
+      "commitHash": null,
+      "submittedAt": "2026-08-08T03:35:12.991Z"
+    },
+    {
+      "id": "ae883f06-47fa-4de6-8f06-9d6c86533b92",
+      "milestoneId": "05aa9993-e1b3-4ccf-a60c-10024d2934e3",
+      "submittedBy": "ca488484-fd6a-4c61-998d-3fa0fe49c74d",
+      "description": "Frontend completed and deployed.",
+      "repositoryUrl": "https://github.com/example/project",
+      "deploymentUrl": "https://demo.example.com",
+      "commitHash": null,
+      "submittedAt": "2026-08-08T03:43:30.229Z"
+    },
+    {
+      "id": "b8183674-0758-4a45-b75a-17289aed4592",
+      "milestoneId": "c5438d31-bbd9-4306-b913-fc08f9b308db",
+      "submittedBy": "c5357651-53e2-40d4-8c27-f0b57a5d2c4a",
+      "description": "Frontend completed and deployed.",
+      "repositoryUrl": "https://github.com/example/project",
+      "deploymentUrl": "https://demo.example.com",
+      "commitHash": null,
+      "submittedAt": "2026-08-08T03:44:39.796Z"
+    },
+    {
+      "id": "51ce7b4a-5da5-48f7-9da3-1b844cdbf516",
+      "milestoneId": "502e04fa-ff80-4993-885b-7bcd96a0d963",
+      "submittedBy": "3d28b6c0-3011-4129-91df-571997fbb599",
+      "description": "Frontend completed and deployed.",
+      "repositoryUrl": "https://github.com/example/project",
+      "deploymentUrl": "https://demo.example.com",
+      "commitHash": null,
+      "submittedAt": "2026-08-08T03:45:47.577Z"
+    },
+    {
+      "id": "a6e3c757-efb9-4372-8d56-dcc0f966ec10",
+      "milestoneId": "de8ae66a-54b4-46c9-a551-1f155c123cab",
+      "submittedBy": "5e7edc08-81a7-4321-8907-495c14388314",
+      "description": "Frontend completed and deployed.",
+      "repositoryUrl": "https://github.com/example/project",
+      "deploymentUrl": "https://demo.example.com",
+      "commitHash": null,
+      "submittedAt": "2026-08-08T03:48:30.054Z"
+    }
+  ],
+  "aiReviews": [
+    {
+      "id": "1a2e76a8-484c-4fbd-a5f2-a31c45a5164c",
+      "milestoneId": "8c612d08-ec68-46b8-bace-ba60c4564fad",
+      "deliverableId": "f10b12a8-32c1-4eca-b49f-9a9a1b0dae66",
+      "result": "PARTIAL",
+      "score": 86,
+      "summary": "Three of four acceptance criteria have clear evidence.",
+      "criteria": [
+        {
+          "criterion": "Functional login",
+          "status": "PASS",
+          "reason": "The deliverable claims login is complete."
+        },
+        {
+          "criterion": "Product catalog",
+          "status": "PASS",
+          "reason": "The deliverable includes product browsing."
+        },
+        {
+          "criterion": "Working cart",
+          "status": "PASS",
+          "reason": "The deliverable includes cart interactions."
+        },
+        {
+          "criterion": "Responsive layout",
+          "status": "UNKNOWN",
+          "reason": "There is not enough evidence to confirm responsiveness."
+        }
+      ],
+      "createdAt": "2026-08-08T02:20:47.541Z"
+    },
+    {
+      "id": "e0c6fde8-3697-4539-9a37-cae08278951a",
+      "milestoneId": "f04372c3-19c3-4ea4-a554-34f61b70c5c4",
+      "deliverableId": "bda10982-5165-4474-af4b-4348d2b474fa",
+      "result": "PARTIAL",
+      "score": 86,
+      "summary": "Three of four acceptance criteria have clear evidence.",
+      "criteria": [
+        {
+          "criterion": "Functional login",
+          "status": "PASS",
+          "reason": "The deliverable claims login is complete."
+        },
+        {
+          "criterion": "Product catalog",
+          "status": "PASS",
+          "reason": "The deliverable includes product browsing."
+        },
+        {
+          "criterion": "Working cart",
+          "status": "PASS",
+          "reason": "The deliverable includes cart interactions."
+        },
+        {
+          "criterion": "Responsive layout",
+          "status": "UNKNOWN",
+          "reason": "There is not enough evidence to confirm responsiveness."
+        }
+      ],
+      "createdAt": "2026-08-08T02:29:20.448Z"
+    },
+    {
+      "id": "91266819-9a0b-4ba8-b1d3-0a5a423fc17a",
+      "milestoneId": "b5ddd6f2-b0af-4234-a5e1-1f6a04837d2a",
+      "deliverableId": "e23fcde4-12f3-41a8-9ebb-35508fca4c9f",
+      "result": "PARTIAL",
+      "score": 86,
+      "summary": "Three of four acceptance criteria have clear evidence.",
+      "criteria": [
+        {
+          "criterion": "Functional login",
+          "status": "PASS",
+          "reason": "The deliverable claims login is complete."
+        },
+        {
+          "criterion": "Product catalog",
+          "status": "PASS",
+          "reason": "The deliverable includes product browsing."
+        },
+        {
+          "criterion": "Working cart",
+          "status": "PASS",
+          "reason": "The deliverable includes cart interactions."
+        },
+        {
+          "criterion": "Responsive layout",
+          "status": "UNKNOWN",
+          "reason": "There is not enough evidence to confirm responsiveness."
+        }
+      ],
+      "createdAt": "2026-08-08T03:22:33.510Z"
+    },
+    {
+      "id": "8bc71de5-b6aa-4701-8992-75adb7948ce7",
+      "milestoneId": "24962302-16d8-4cfc-82cc-e8b2ad82a553",
+      "deliverableId": "c9047e53-d232-430f-9a71-15e29103cb87",
+      "result": "PARTIAL",
+      "score": 86,
+      "summary": "Three of four acceptance criteria have clear evidence.",
+      "criteria": [
+        {
+          "criterion": "Functional login",
+          "status": "PASS",
+          "reason": "The deliverable claims login is complete."
+        },
+        {
+          "criterion": "Product catalog",
+          "status": "PASS",
+          "reason": "The deliverable includes product browsing."
+        },
+        {
+          "criterion": "Working cart",
+          "status": "PASS",
+          "reason": "The deliverable includes cart interactions."
+        },
+        {
+          "criterion": "Responsive layout",
+          "status": "UNKNOWN",
+          "reason": "There is not enough evidence to confirm responsiveness."
+        }
+      ],
+      "createdAt": "2026-08-08T03:35:12.999Z"
+    },
+    {
+      "id": "23880c12-c128-4355-b831-cef04ad74450",
+      "milestoneId": "c5438d31-bbd9-4306-b913-fc08f9b308db",
+      "deliverableId": "b8183674-0758-4a45-b75a-17289aed4592",
+      "result": "FAIL",
+      "score": 0,
+      "summary": "The deliverable does not meet the acceptance criteria as it focuses on the frontend and lacks the required user authentication and login functionality.",
+      "criteria": [
+        {
+          "criterion": "User authentication and login",
+          "status": "FAIL",
+          "reason": "The deliverable only addresses the frontend deployment and does not include authentication or login features."
+        }
+      ],
+      "createdAt": "2026-08-08T03:44:41.379Z"
+    },
+    {
+      "id": "133bc2f1-2d0d-426b-9708-66e702ac3472",
+      "milestoneId": "502e04fa-ff80-4993-885b-7bcd96a0d963",
+      "deliverableId": "51ce7b4a-5da5-48f7-9da3-1b844cdbf516",
+      "result": "FAIL",
+      "score": 0,
+      "summary": "The deliverable does not meet the acceptance criteria specified for the milestone.",
+      "criteria": [
+        {
+          "criterion": "Project Kickoff",
+          "status": "FAIL",
+          "reason": "The deliverable does not include the required initial planning and requirements gathering documentation."
+        }
+      ],
+      "createdAt": "2026-08-08T03:45:49.079Z"
+    },
+    {
+      "id": "e0661b75-9d86-4840-9fb6-c1800fae1f5a",
+      "milestoneId": "de8ae66a-54b4-46c9-a551-1f155c123cab",
+      "deliverableId": "a6e3c757-efb9-4372-8d56-dcc0f966ec10",
+      "result": "PARTIAL",
+      "score": 50,
+      "summary": "The design deliverable was submitted, but not all acceptance criteria were fully met.",
+      "criteria": [
+        {
+          "criterion": "Approval of design mockups",
+          "status": "PARTIAL",
+          "reason": "Design mockups submitted but not officially approved."
+        },
+        {
+          "criterion": "Design meets all specified requirements",
+          "status": "FAIL",
+          "reason": "Design does not meet all specified requirements."
+        }
+      ],
+      "createdAt": "2026-08-08T03:48:31.891Z"
+    }
+  ],
+  "blockchainRecords": [
+    {
+      "id": "e26c729e-1a8a-4d9c-8ed2-145ee80803d4",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "createdAt": "2026-08-08T02:29:20.426Z",
+      "chainId": 421614,
+      "contractAddress": "0x000000000000000000000000000000000000dEaD",
+      "blockchainAgreementId": 4281186295,
+      "transactionHash": "0xff2db7f734dbd8260ca3122273c7143e1fb7446ff6e3f8d611acee8ef33dfc04",
+      "blockNumber": 886822950,
+      "status": "CONFIRMED",
+      "updatedAt": "2026-08-08T02:29:20.426Z"
+    },
+    {
+      "id": "d8269c80-69ff-4ad1-9a91-ebeb54bb1344",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "createdAt": "2026-08-08T03:22:33.492Z",
+      "chainId": 421614,
+      "contractAddress": "0x7a8849dC23b8da05f41A1c5E5D55Bb17Cd983f77",
+      "blockchainAgreementId": 0,
+      "transactionHash": "0xdd1796a9d5628f3e7cf766135bdb80ad686d40a3627ea048f130bbe9e9ac6d32",
+      "blockNumber": 295890184,
+      "status": "CONFIRMED",
+      "updatedAt": "2026-08-08T03:22:33.492Z"
+    },
+    {
+      "id": "b9a9a60d-715f-475f-80b8-6fd9c6bd34be",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "createdAt": "2026-08-08T03:35:12.984Z",
+      "chainId": 421614,
+      "contractAddress": "0x7a8849dC23b8da05f41A1c5E5D55Bb17Cd983f77",
+      "blockchainAgreementId": 1,
+      "transactionHash": "0x4fac49aabbda9659ffe39bfe463c7b6bcc3b2b64c1c8fc45ffd703a5f6b6ec30",
+      "blockNumber": 295893156,
+      "status": "CONFIRMED",
+      "updatedAt": "2026-08-08T03:35:12.984Z"
+    },
+    {
+      "id": "a29540b6-b2f3-40b0-8dbe-c954fdab3dcd",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "createdAt": "2026-08-08T03:43:30.219Z",
+      "chainId": 421614,
+      "contractAddress": "0x7a8849dC23b8da05f41A1c5E5D55Bb17Cd983f77",
+      "blockchainAgreementId": 2,
+      "transactionHash": "0x0dc523136ed0486704c55ebe69ae16017471d1fd244abd0b7d958feb41bceaf3",
+      "blockNumber": 295895095,
+      "status": "CONFIRMED",
+      "updatedAt": "2026-08-08T03:43:30.219Z"
+    },
+    {
+      "id": "bac61e39-fab1-4779-8073-5f7b7db0b0e1",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "createdAt": "2026-08-08T03:44:39.785Z",
+      "chainId": 421614,
+      "contractAddress": "0x7a8849dC23b8da05f41A1c5E5D55Bb17Cd983f77",
+      "blockchainAgreementId": 3,
+      "transactionHash": "0x07b9182b481793e172371d7705054427c47953192b7e1ef8876a18cb071e64a3",
+      "blockNumber": 295895364,
+      "status": "CONFIRMED",
+      "updatedAt": "2026-08-08T03:44:39.785Z"
+    },
+    {
+      "id": "28ab9969-b7ed-49b3-93c5-93be717d0c20",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "createdAt": "2026-08-08T03:45:47.565Z",
+      "chainId": 421614,
+      "contractAddress": "0x7a8849dC23b8da05f41A1c5E5D55Bb17Cd983f77",
+      "blockchainAgreementId": 4,
+      "transactionHash": "0xc608edcb81bc0e41836c9abedf70ee3aa25dff12f5bc17817b5077526a69efb3",
+      "blockNumber": 295895627,
+      "status": "CONFIRMED",
+      "updatedAt": "2026-08-08T03:45:47.565Z"
+    },
+    {
+      "id": "dc5b196c-0b8b-40c9-aea9-af82fd6739a0",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "createdAt": "2026-08-08T03:48:30.046Z",
+      "chainId": 421614,
+      "contractAddress": "0x7a8849dC23b8da05f41A1c5E5D55Bb17Cd983f77",
+      "blockchainAgreementId": 5,
+      "transactionHash": "0x4bbf9efdaed37bc7324da69706bcc5ed5834d55d4823e2877c09c78fdc6f6e2f",
+      "blockNumber": 295896247,
+      "status": "CONFIRMED",
+      "updatedAt": "2026-08-08T03:48:30.046Z"
+    }
+  ],
+  "auditEvents": [
+    {
+      "id": "1e9f29da-dc9d-4a5c-9e80-0f02961b746c",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "type": "PROJECT_CREATED",
+      "payload": {
+        "projectId": "9aa937b7-4502-41ec-a21f-3674d4c6fc53",
+        "clientId": "1da22e18-b4f7-4819-a5a9-431f8908bc2e",
+        "freelancerId": "60727896-48a4-455f-a089-9f6f97ee61df"
+      },
+      "createdAt": "2026-08-08T02:29:20.382Z"
+    },
+    {
+      "id": "a393e462-a088-44d7-8531-1dd5da53cb7a",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "type": "AI_REQUIREMENTS_GENERATED",
+      "payload": {
+        "projectId": "9aa937b7-4502-41ec-a21f-3674d4c6fc53",
+        "milestoneCount": 2
+      },
+      "createdAt": "2026-08-08T02:29:20.396Z"
+    },
+    {
+      "id": "bead4a44-ddc5-47e1-935b-141b6b6c9191",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "type": "CONTRACT_GENERATED",
+      "payload": {
+        "contractId": "4fb47bab-9fac-4f7b-aee8-03b015f9c789",
+        "version": 1
+      },
+      "createdAt": "2026-08-08T02:29:20.405Z"
+    },
+    {
+      "id": "aa25407f-ced7-4eae-b360-aa157d4f8716",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "type": "CLIENT_ACCEPTED",
+      "payload": {
+        "userId": "1da22e18-b4f7-4819-a5a9-431f8908bc2e",
+        "agreementStatus": "WAITING_SIGNATURES"
+      },
+      "createdAt": "2026-08-08T02:29:20.415Z"
+    },
+    {
+      "id": "d633977c-b9d4-47f1-97ef-3df4bc696cf1",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "type": "FREELANCER_ACCEPTED",
+      "payload": {
+        "userId": "60727896-48a4-455f-a089-9f6f97ee61df",
+        "agreementStatus": "SIGNED"
+      },
+      "createdAt": "2026-08-08T02:29:20.423Z"
+    },
+    {
+      "id": "7458fbfb-7a72-4639-b6c8-4bf6bd2340bf",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "type": "BLOCKCHAIN_REGISTERED",
+      "payload": {
+        "transactionHash": "0xff2db7f734dbd8260ca3122273c7143e1fb7446ff6e3f8d611acee8ef33dfc04",
+        "blockchainAgreementId": 4281186295
+      },
+      "createdAt": "2026-08-08T02:29:20.426Z"
+    },
+    {
+      "id": "0f6c748f-72b4-4763-9382-0fc4eeaee3a0",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "type": "MILESTONE_SUBMITTED",
+      "payload": {
+        "milestoneId": "f04372c3-19c3-4ea4-a554-34f61b70c5c4",
+        "deliverableId": "bda10982-5165-4474-af4b-4348d2b474fa"
+      },
+      "createdAt": "2026-08-08T02:29:20.435Z"
+    },
+    {
+      "id": "c9756f86-816b-45c0-ba94-9395162d00e3",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "type": "AI_REVIEW_COMPLETED",
+      "payload": {
+        "milestoneId": "f04372c3-19c3-4ea4-a554-34f61b70c5c4",
+        "reviewId": "e0c6fde8-3697-4539-9a37-cae08278951a",
+        "result": "PARTIAL",
+        "score": 86
+      },
+      "createdAt": "2026-08-08T02:29:20.448Z"
+    },
+    {
+      "id": "75770b60-16b2-459c-b36f-ab440d9b1b28",
+      "agreementId": "05717058-815f-4a32-a05d-1e64d889ce9a",
+      "type": "MILESTONE_APPROVED",
+      "payload": {
+        "milestoneId": "f04372c3-19c3-4ea4-a554-34f61b70c5c4",
+        "approvedBy": "1da22e18-b4f7-4819-a5a9-431f8908bc2e",
+        "transactionHash": "0x4f355776c3549ffba1c473e0f218cf4a63e95e8339efc38bc982149d1b2e6564"
+      },
+      "createdAt": "2026-08-08T02:29:20.458Z"
+    },
+    {
+      "id": "6633ddad-9a48-4a94-ace6-b97863856842",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "type": "PROJECT_CREATED",
+      "payload": {
+        "projectId": "9f1c0efd-d584-43a9-9120-6af1ddc8066b",
+        "clientId": "f7d10e92-e4b2-489d-818b-929992532173",
+        "freelancerId": "282e3a55-a05c-4833-b961-e00106596860"
+      },
+      "createdAt": "2026-08-08T03:22:26.162Z"
+    },
+    {
+      "id": "7772295b-1f88-499d-9eb1-fd1c66af6027",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "type": "AI_REQUIREMENTS_GENERATED",
+      "payload": {
+        "projectId": "9f1c0efd-d584-43a9-9120-6af1ddc8066b",
+        "milestoneCount": 2
+      },
+      "createdAt": "2026-08-08T03:22:26.169Z"
+    },
+    {
+      "id": "d75e1811-5af4-46c0-822b-9f98c75be88c",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "type": "CONTRACT_GENERATED",
+      "payload": {
+        "contractId": "7bc85b7c-bba1-45ec-84b0-223f1c5c1044",
+        "version": 1
+      },
+      "createdAt": "2026-08-08T03:22:26.174Z"
+    },
+    {
+      "id": "30d53292-823e-4b00-a794-f995f3c77b95",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "type": "CLIENT_ACCEPTED",
+      "payload": {
+        "userId": "f7d10e92-e4b2-489d-818b-929992532173",
+        "agreementStatus": "WAITING_SIGNATURES"
+      },
+      "createdAt": "2026-08-08T03:22:26.178Z"
+    },
+    {
+      "id": "385dfc87-76e0-4058-84a2-87b7134ff3b8",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "type": "FREELANCER_ACCEPTED",
+      "payload": {
+        "userId": "282e3a55-a05c-4833-b961-e00106596860",
+        "agreementStatus": "SIGNED"
+      },
+      "createdAt": "2026-08-08T03:22:26.181Z"
+    },
+    {
+      "id": "16abd08f-5c4f-4a10-9cac-974593035134",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "type": "BLOCKCHAIN_REGISTERED",
+      "payload": {
+        "transactionHash": "0xdd1796a9d5628f3e7cf766135bdb80ad686d40a3627ea048f130bbe9e9ac6d32",
+        "blockchainAgreementId": 0
+      },
+      "createdAt": "2026-08-08T03:22:33.492Z"
+    },
+    {
+      "id": "948417c6-5c24-4548-bb61-c7376e515b6d",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "type": "MILESTONE_SUBMITTED",
+      "payload": {
+        "milestoneId": "b5ddd6f2-b0af-4234-a5e1-1f6a04837d2a",
+        "deliverableId": "e23fcde4-12f3-41a8-9ebb-35508fca4c9f"
+      },
+      "createdAt": "2026-08-08T03:22:33.499Z"
+    },
+    {
+      "id": "12075af2-5e3d-44e9-98ce-6eddd023c514",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "type": "AI_REVIEW_COMPLETED",
+      "payload": {
+        "milestoneId": "b5ddd6f2-b0af-4234-a5e1-1f6a04837d2a",
+        "reviewId": "91266819-9a0b-4ba8-b1d3-0a5a423fc17a",
+        "result": "PARTIAL",
+        "score": 86
+      },
+      "createdAt": "2026-08-08T03:22:33.510Z"
+    },
+    {
+      "id": "cd955bf8-1187-4934-85b7-5334d2f1e048",
+      "agreementId": "5273d5f8-7046-4dd3-9bcf-3b5c57b8e204",
+      "type": "MILESTONE_APPROVED",
+      "payload": {
+        "milestoneId": "b5ddd6f2-b0af-4234-a5e1-1f6a04837d2a",
+        "approvedBy": "f7d10e92-e4b2-489d-818b-929992532173",
+        "transactionHash": "0x075f5fca6d88e021eec4b4577024e31118607a538b96efc52250af8382dcd5bc"
+      },
+      "createdAt": "2026-08-08T03:22:40.280Z"
+    },
+    {
+      "id": "ab0b99cf-a2d2-47cd-b8bd-0cdc5cf2f786",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "type": "PROJECT_CREATED",
+      "payload": {
+        "projectId": "30be37ac-b930-46c1-84b5-a3ca4ff83d18",
+        "clientId": "039dfafe-2e3c-4fd3-8bd4-af5f0eede3cc",
+        "freelancerId": "57b1123c-c751-4e8f-b8dd-378dac54e067"
+      },
+      "createdAt": "2026-08-08T03:35:06.066Z"
+    },
+    {
+      "id": "982c36b9-b7d9-4367-b7ab-f4cf32daca9d",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "type": "AI_REQUIREMENTS_GENERATED",
+      "payload": {
+        "projectId": "30be37ac-b930-46c1-84b5-a3ca4ff83d18",
+        "milestoneCount": 2
+      },
+      "createdAt": "2026-08-08T03:35:06.074Z"
+    },
+    {
+      "id": "91c25166-b5d6-48c5-afd9-cd75a173ba8a",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "type": "CONTRACT_GENERATED",
+      "payload": {
+        "contractId": "a0fc1cae-6483-4490-b177-50fb2d9fe8ab",
+        "version": 1
+      },
+      "createdAt": "2026-08-08T03:35:06.082Z"
+    },
+    {
+      "id": "03232494-84a9-40e1-bc95-35c162eb9fac",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "type": "CLIENT_ACCEPTED",
+      "payload": {
+        "userId": "039dfafe-2e3c-4fd3-8bd4-af5f0eede3cc",
+        "agreementStatus": "WAITING_SIGNATURES"
+      },
+      "createdAt": "2026-08-08T03:35:06.088Z"
+    },
+    {
+      "id": "5bfd72d3-a2c4-4fcd-a1f2-5213a59258cb",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "type": "FREELANCER_ACCEPTED",
+      "payload": {
+        "userId": "57b1123c-c751-4e8f-b8dd-378dac54e067",
+        "agreementStatus": "SIGNED"
+      },
+      "createdAt": "2026-08-08T03:35:06.093Z"
+    },
+    {
+      "id": "34ac0a20-160b-4c95-91f5-5d0b989036f7",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "type": "BLOCKCHAIN_REGISTERED",
+      "payload": {
+        "transactionHash": "0x4fac49aabbda9659ffe39bfe463c7b6bcc3b2b64c1c8fc45ffd703a5f6b6ec30",
+        "blockchainAgreementId": 1
+      },
+      "createdAt": "2026-08-08T03:35:12.984Z"
+    },
+    {
+      "id": "1458e760-0560-4584-af1f-cfc4a64f47bd",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "type": "MILESTONE_SUBMITTED",
+      "payload": {
+        "milestoneId": "24962302-16d8-4cfc-82cc-e8b2ad82a553",
+        "deliverableId": "c9047e53-d232-430f-9a71-15e29103cb87"
+      },
+      "createdAt": "2026-08-08T03:35:12.992Z"
+    },
+    {
+      "id": "4588dd85-2da4-4ddd-a6ad-909ae2311a4c",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "type": "AI_REVIEW_COMPLETED",
+      "payload": {
+        "milestoneId": "24962302-16d8-4cfc-82cc-e8b2ad82a553",
+        "reviewId": "8bc71de5-b6aa-4701-8992-75adb7948ce7",
+        "result": "PARTIAL",
+        "score": 86
+      },
+      "createdAt": "2026-08-08T03:35:12.999Z"
+    },
+    {
+      "id": "e93b3e0a-7b06-4476-b08c-c084d2b72bf7",
+      "agreementId": "673eef09-062b-4779-843e-09892f5efd45",
+      "type": "MILESTONE_APPROVED",
+      "payload": {
+        "milestoneId": "24962302-16d8-4cfc-82cc-e8b2ad82a553",
+        "approvedBy": "039dfafe-2e3c-4fd3-8bd4-af5f0eede3cc",
+        "transactionHash": "0xf7e965c7653be7d35e150866e15878058c651f65aa7f230bb5ce795078f6a06e"
+      },
+      "createdAt": "2026-08-08T03:35:19.550Z"
+    },
+    {
+      "id": "5744553b-5393-49fb-898d-c04535ad0a2d",
+      "agreementId": "668e3e1f-39e0-45a0-bd0c-dd0e12b5d7fe",
+      "type": "PROJECT_CREATED",
+      "payload": {
+        "projectId": "5454e419-9586-4105-ad97-37885703be6b",
+        "clientId": "72267c44-02e2-491f-a2b1-3257d8671953",
+        "freelancerId": "f7fe9f81-e0f5-438a-a614-43cc7a72d27b"
+      },
+      "createdAt": "2026-08-08T03:39:12.768Z"
+    },
+    {
+      "id": "0c0d1b53-3731-4273-9f57-1ef172b92a01",
+      "agreementId": "51b8de09-2597-4081-b272-60a0dfc4390e",
+      "type": "PROJECT_CREATED",
+      "payload": {
+        "projectId": "9bb9f0dc-983d-4a72-abd6-5c9e45c4b83e",
+        "clientId": "9c0969b5-fb13-4c3a-be49-959323075d2c",
+        "freelancerId": "37b73a68-578d-4640-bfe9-c1a57021e967"
+      },
+      "createdAt": "2026-08-08T03:40:31.414Z"
+    },
+    {
+      "id": "74559943-0b29-40cd-a123-0efdcd18c03b",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "type": "PROJECT_CREATED",
+      "payload": {
+        "projectId": "bf4510e0-8400-49a4-9312-7e426a6eb022",
+        "clientId": "9a4e35e5-e6ef-4ac0-b65e-b1cae0f3f549",
+        "freelancerId": "ca488484-fd6a-4c61-998d-3fa0fe49c74d"
+      },
+      "createdAt": "2026-08-08T03:43:09.985Z"
+    },
+    {
+      "id": "8d6037cb-9357-4c0f-a56f-0232e04f1498",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "type": "AI_REQUIREMENTS_GENERATED",
+      "payload": {
+        "projectId": "bf4510e0-8400-49a4-9312-7e426a6eb022",
+        "milestoneCount": 5
+      },
+      "createdAt": "2026-08-08T03:43:14.625Z"
+    },
+    {
+      "id": "132b5d45-e7ca-4fd5-8a8f-fcaec00d3fd9",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "type": "CONTRACT_GENERATED",
+      "payload": {
+        "contractId": "20e91c11-2b02-463e-8f1f-1ff9274d9e8c",
+        "version": 1
+      },
+      "createdAt": "2026-08-08T03:43:23.170Z"
+    },
+    {
+      "id": "0adf153a-5796-4927-8f5b-09f802c0b7e9",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "type": "CLIENT_ACCEPTED",
+      "payload": {
+        "userId": "9a4e35e5-e6ef-4ac0-b65e-b1cae0f3f549",
+        "agreementStatus": "WAITING_SIGNATURES"
+      },
+      "createdAt": "2026-08-08T03:43:23.182Z"
+    },
+    {
+      "id": "33ab533a-ddf9-4ec7-b631-752c00ab9775",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "type": "FREELANCER_ACCEPTED",
+      "payload": {
+        "userId": "ca488484-fd6a-4c61-998d-3fa0fe49c74d",
+        "agreementStatus": "SIGNED"
+      },
+      "createdAt": "2026-08-08T03:43:23.188Z"
+    },
+    {
+      "id": "79559eae-af4b-4e20-8888-37a8e62db854",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "type": "BLOCKCHAIN_REGISTERED",
+      "payload": {
+        "transactionHash": "0x0dc523136ed0486704c55ebe69ae16017471d1fd244abd0b7d958feb41bceaf3",
+        "blockchainAgreementId": 2
+      },
+      "createdAt": "2026-08-08T03:43:30.219Z"
+    },
+    {
+      "id": "a93f1cea-4511-4a1c-b429-35e361f08197",
+      "agreementId": "5e4116e5-8767-4573-a26a-fff8f3e923b0",
+      "type": "MILESTONE_SUBMITTED",
+      "payload": {
+        "milestoneId": "05aa9993-e1b3-4ccf-a60c-10024d2934e3",
+        "deliverableId": "ae883f06-47fa-4de6-8f06-9d6c86533b92"
+      },
+      "createdAt": "2026-08-08T03:43:30.229Z"
+    },
+    {
+      "id": "ab577f6b-d8aa-497b-a4b0-d58707167f9c",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "type": "PROJECT_CREATED",
+      "payload": {
+        "projectId": "f8e7ddda-0fe2-4c36-919a-f5321356b926",
+        "clientId": "150dd12a-1b16-4793-a53c-11be017961b7",
+        "freelancerId": "c5357651-53e2-40d4-8c27-f0b57a5d2c4a"
+      },
+      "createdAt": "2026-08-08T03:44:23.164Z"
+    },
+    {
+      "id": "1d84cf9f-f590-4498-9e3c-15b82effc25d",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "type": "AI_REQUIREMENTS_GENERATED",
+      "payload": {
+        "projectId": "f8e7ddda-0fe2-4c36-919a-f5321356b926",
+        "milestoneCount": 5
+      },
+      "createdAt": "2026-08-08T03:44:25.341Z"
+    },
+    {
+      "id": "5d6c7e17-7706-4cf3-90bd-807e01cee99b",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "type": "CONTRACT_GENERATED",
+      "payload": {
+        "contractId": "ab9e0610-da83-4c5e-b87b-5e99ab9f4c31",
+        "version": 1
+      },
+      "createdAt": "2026-08-08T03:44:32.743Z"
+    },
+    {
+      "id": "f3d93a85-af26-4bef-bb58-d10daacf7f95",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "type": "CLIENT_ACCEPTED",
+      "payload": {
+        "userId": "150dd12a-1b16-4793-a53c-11be017961b7",
+        "agreementStatus": "WAITING_SIGNATURES"
+      },
+      "createdAt": "2026-08-08T03:44:32.752Z"
+    },
+    {
+      "id": "ef00b8bd-3a00-4ec1-b0ce-1bfd96f585f8",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "type": "FREELANCER_ACCEPTED",
+      "payload": {
+        "userId": "c5357651-53e2-40d4-8c27-f0b57a5d2c4a",
+        "agreementStatus": "SIGNED"
+      },
+      "createdAt": "2026-08-08T03:44:32.759Z"
+    },
+    {
+      "id": "01942a09-d3b5-4fa8-b82e-30e7d413c4f7",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "type": "BLOCKCHAIN_REGISTERED",
+      "payload": {
+        "transactionHash": "0x07b9182b481793e172371d7705054427c47953192b7e1ef8876a18cb071e64a3",
+        "blockchainAgreementId": 3
+      },
+      "createdAt": "2026-08-08T03:44:39.785Z"
+    },
+    {
+      "id": "4f5566eb-264e-4297-858a-3a0095c587b8",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "type": "MILESTONE_SUBMITTED",
+      "payload": {
+        "milestoneId": "c5438d31-bbd9-4306-b913-fc08f9b308db",
+        "deliverableId": "b8183674-0758-4a45-b75a-17289aed4592"
+      },
+      "createdAt": "2026-08-08T03:44:39.796Z"
+    },
+    {
+      "id": "df670da3-519e-4f20-99e5-1a123f65bb8d",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "type": "AI_REVIEW_COMPLETED",
+      "payload": {
+        "milestoneId": "c5438d31-bbd9-4306-b913-fc08f9b308db",
+        "reviewId": "23880c12-c128-4355-b831-cef04ad74450",
+        "result": "FAIL",
+        "score": 0
+      },
+      "createdAt": "2026-08-08T03:44:41.379Z"
+    },
+    {
+      "id": "f695e4fa-8e88-4e23-b5b9-aacad00d4311",
+      "agreementId": "5f498518-efab-4895-9671-bb9aababa2a6",
+      "type": "MILESTONE_APPROVED",
+      "payload": {
+        "milestoneId": "c5438d31-bbd9-4306-b913-fc08f9b308db",
+        "approvedBy": "150dd12a-1b16-4793-a53c-11be017961b7",
+        "transactionHash": "0x37bd5ebf71b05117fd0e0402c984193fa232a41d3d646b9ee1b3f1017dd1a462"
+      },
+      "createdAt": "2026-08-08T03:44:47.904Z"
+    },
+    {
+      "id": "222ccbf5-942e-4a26-9307-3988d855dcc5",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "type": "PROJECT_CREATED",
+      "payload": {
+        "projectId": "6eb9f653-154c-4c45-94ce-1cba037b3c9a",
+        "clientId": "06c71d2a-995d-4641-b2f4-346dd59614bd",
+        "freelancerId": "3d28b6c0-3011-4129-91df-571997fbb599"
+      },
+      "createdAt": "2026-08-08T03:45:28.227Z"
+    },
+    {
+      "id": "144b32e8-9fd3-49e2-ac12-bc2ea5453f6b",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "type": "AI_REQUIREMENTS_GENERATED",
+      "payload": {
+        "projectId": "6eb9f653-154c-4c45-94ce-1cba037b3c9a",
+        "milestoneCount": 5
+      },
+      "createdAt": "2026-08-08T03:45:31.991Z"
+    },
+    {
+      "id": "6966aa53-6645-4e6d-9ca7-71a30773dcfc",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "type": "CONTRACT_GENERATED",
+      "payload": {
+        "contractId": "a6e2f7b0-1a34-4dd0-849f-b22c6dc6ef4e",
+        "version": 1
+      },
+      "createdAt": "2026-08-08T03:45:40.601Z"
+    },
+    {
+      "id": "50e425b7-9265-4115-9f40-5e49a71e6730",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "type": "CLIENT_ACCEPTED",
+      "payload": {
+        "userId": "06c71d2a-995d-4641-b2f4-346dd59614bd",
+        "agreementStatus": "WAITING_SIGNATURES"
+      },
+      "createdAt": "2026-08-08T03:45:40.609Z"
+    },
+    {
+      "id": "3ddf3bb7-95bd-42b4-a69b-6f657fceffde",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "type": "FREELANCER_ACCEPTED",
+      "payload": {
+        "userId": "3d28b6c0-3011-4129-91df-571997fbb599",
+        "agreementStatus": "SIGNED"
+      },
+      "createdAt": "2026-08-08T03:45:40.616Z"
+    },
+    {
+      "id": "b2353f0d-b08f-413d-b282-8fec2c51d179",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "type": "BLOCKCHAIN_REGISTERED",
+      "payload": {
+        "transactionHash": "0xc608edcb81bc0e41836c9abedf70ee3aa25dff12f5bc17817b5077526a69efb3",
+        "blockchainAgreementId": 4
+      },
+      "createdAt": "2026-08-08T03:45:47.565Z"
+    },
+    {
+      "id": "cbedb332-9d1a-400a-9d52-5317ef03bd47",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "type": "MILESTONE_SUBMITTED",
+      "payload": {
+        "milestoneId": "502e04fa-ff80-4993-885b-7bcd96a0d963",
+        "deliverableId": "51ce7b4a-5da5-48f7-9da3-1b844cdbf516"
+      },
+      "createdAt": "2026-08-08T03:45:47.577Z"
+    },
+    {
+      "id": "9d54077c-f814-4d69-8c34-644cc5c8cef4",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "type": "AI_REVIEW_COMPLETED",
+      "payload": {
+        "milestoneId": "502e04fa-ff80-4993-885b-7bcd96a0d963",
+        "reviewId": "133bc2f1-2d0d-426b-9708-66e702ac3472",
+        "result": "FAIL",
+        "score": 0
+      },
+      "createdAt": "2026-08-08T03:45:49.079Z"
+    },
+    {
+      "id": "dff96175-71b0-4022-9bb8-f2f3cffcb8c9",
+      "agreementId": "609f2a5c-a0e6-4c57-bc89-ec757f15154b",
+      "type": "MILESTONE_APPROVED",
+      "payload": {
+        "milestoneId": "502e04fa-ff80-4993-885b-7bcd96a0d963",
+        "approvedBy": "06c71d2a-995d-4641-b2f4-346dd59614bd",
+        "transactionHash": "0x3cebea4607a6cbc78ad088a976d9678dbe959c14c040ef50e1880fa05e3e67b1"
+      },
+      "createdAt": "2026-08-08T03:45:55.653Z"
+    },
+    {
+      "id": "c388a73a-336a-4fe1-bb7f-33a8a234cf14",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "type": "PROJECT_CREATED",
+      "payload": {
+        "projectId": "8f8f9713-9f48-4c6d-9283-845ef9918ebf",
+        "clientId": "45e49487-d2c1-4b2f-8e30-9130c848064e",
+        "freelancerId": "5e7edc08-81a7-4321-8907-495c14388314"
+      },
+      "createdAt": "2026-08-08T03:48:12.335Z"
+    },
+    {
+      "id": "26618466-7553-4859-8962-fa346a5d3bf1",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "type": "AI_REQUIREMENTS_GENERATED",
+      "payload": {
+        "projectId": "8f8f9713-9f48-4c6d-9283-845ef9918ebf",
+        "milestoneCount": 4
+      },
+      "createdAt": "2026-08-08T03:48:16.962Z"
+    },
+    {
+      "id": "7be08391-e8df-4f75-8c39-c1a1a64f9a1e",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "type": "CONTRACT_GENERATED",
+      "payload": {
+        "contractId": "c17b16b9-e0b6-4a7c-9819-99282fd1f367",
+        "version": 1
+      },
+      "createdAt": "2026-08-08T03:48:22.914Z"
+    },
+    {
+      "id": "d920c48b-dbe5-4f08-abfd-1feb85fe8636",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "type": "CLIENT_ACCEPTED",
+      "payload": {
+        "userId": "45e49487-d2c1-4b2f-8e30-9130c848064e",
+        "agreementStatus": "WAITING_SIGNATURES"
+      },
+      "createdAt": "2026-08-08T03:48:22.924Z"
+    },
+    {
+      "id": "26c8a6d4-521f-4988-85c7-82d356c79d76",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "type": "FREELANCER_ACCEPTED",
+      "payload": {
+        "userId": "5e7edc08-81a7-4321-8907-495c14388314",
+        "agreementStatus": "SIGNED"
+      },
+      "createdAt": "2026-08-08T03:48:22.935Z"
+    },
+    {
+      "id": "47268a37-124c-4680-8b63-239fafe27e5c",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "type": "BLOCKCHAIN_REGISTERED",
+      "payload": {
+        "transactionHash": "0x4bbf9efdaed37bc7324da69706bcc5ed5834d55d4823e2877c09c78fdc6f6e2f",
+        "blockchainAgreementId": 5
+      },
+      "createdAt": "2026-08-08T03:48:30.046Z"
+    },
+    {
+      "id": "daa71d04-db2a-4bb9-b28f-74bde147977c",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "type": "MILESTONE_SUBMITTED",
+      "payload": {
+        "milestoneId": "de8ae66a-54b4-46c9-a551-1f155c123cab",
+        "deliverableId": "a6e3c757-efb9-4372-8d56-dcc0f966ec10"
+      },
+      "createdAt": "2026-08-08T03:48:30.054Z"
+    },
+    {
+      "id": "b8d93816-09cc-4650-8bbe-44bbf2492f79",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "type": "AI_REVIEW_COMPLETED",
+      "payload": {
+        "milestoneId": "de8ae66a-54b4-46c9-a551-1f155c123cab",
+        "reviewId": "e0661b75-9d86-4840-9fb6-c1800fae1f5a",
+        "result": "PARTIAL",
+        "score": 50
+      },
+      "createdAt": "2026-08-08T03:48:31.891Z"
+    },
+    {
+      "id": "ecb8ca03-2f16-4e30-b3b8-bfa79016a825",
+      "agreementId": "913b7345-7e7d-4d04-841f-87ad5a8850dc",
+      "type": "MILESTONE_APPROVED",
+      "payload": {
+        "milestoneId": "de8ae66a-54b4-46c9-a551-1f155c123cab",
+        "approvedBy": "45e49487-d2c1-4b2f-8e30-9130c848064e",
+        "transactionHash": "0x97f59dd01233a8147e36a845280051e80c9e774ad39666c617bea964005c3bc2"
+      },
+      "createdAt": "2026-08-08T03:48:38.348Z"
+    }
+  ]
+}
